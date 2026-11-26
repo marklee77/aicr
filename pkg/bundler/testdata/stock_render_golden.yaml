@@ -4810,7 +4810,7 @@ h100-gke-cos-inference-dynamo+knative:
   005-knative-serving/Chart.yaml: 164f8c69cf25d53b2c5320a3ab2c73294d9627eadebccb6d1aa66b439f663019
   005-knative-serving/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   005-knative-serving/install.sh: 7a3aea75aefe19291fafd888c25d1e95c70c81ce708e0de6c212024901957d9b
-  005-knative-serving/templates/knative-serving.yaml: 700b20ee48c4898103db01504b221bd9b03d77979fe95b3398ecb24515bc2d40
+  005-knative-serving/templates/knative-serving.yaml: eda735836c86ecd5f5b0b641211805f47cd19343162123fc07b585b6ad8f4b2c
   005-knative-serving/values.yaml: 716ac9e3db021fa6708485a4fe601488c103becfc859302811c64eba08609187
   006-nodewright-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   006-nodewright-operator/install.sh: 5c369f979f2008b30aeab8658a89ba0868f36ae5df1df39557138401048ccdb7
@@ -4897,7 +4897,7 @@ h100-gke-cos-inference-dynamo+knative:
   README.md: 4c6bdceb6ebb582c1b3fc0d6af78c710e9ac328052353c3e6b8028c7354bdbb7
   UPGRADING.md: 1ffd0eeefe4bb9195052078c805fb892be3f956220c053c9cfc0ff05ad4b3cb3
   bundle-info.yaml: a27d667c8c4751acbbddec52053627464dbad8d15a628f02d9b61e8c836c77ca
-  checksums.txt: d78f7add50f704a5c53f0a8a22a56f6313b2bbe777799fc42ed71c4b04609ba5
+  checksums.txt: e2f95cf2cbb183fa247167159349c5de0730d3bde433b4274bcf148e4f4365b7
   data/overlays/stock-render-opt-in.yaml: aca45cd707e9340ba67a197f6464662cc8a401d3cd566a58f254a1ea6a325453
   data/registry.yaml: f9dbb0c0e12b4f7932d93c44aded6be227bdb838c5be22e9ef0df93b3386ae1c
   deploy.sh: 88b61b485a60390b9943e39d3e3ec72b1881a46692a3f19ab717295888d11a78

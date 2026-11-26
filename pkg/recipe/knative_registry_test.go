@@ -19,7 +19,9 @@ import (
 	"strings"
 	"testing"
 
+	"aicr.run/pkg/bom"
 	"aicr.run/recipes"
+	"golang.org/x/mod/semver"
 	"gopkg.in/yaml.v3"
 )
 
@@ -145,6 +147,60 @@ func TestKnativeServingVersionMatchesOperator(t *testing.T) {
 	}
 }
 
+// TestKnativeDeclaredImagesMatchServingVersion keeps the Serving images that
+// knative-serving's images.yaml declares for the release its values request
+// read from that release. A source naming another release means the entry's
+// key and its digests disagree.
+func TestKnativeDeclaredImagesMatchServingVersion(t *testing.T) {
+	t.Parallel()
+
+	values := readKnativeServingValues(t)
+	version, ok := values["version"].(string)
+	if !ok || version == "" {
+		t.Fatalf("%s must set version as a string", knativeServingValuesFile)
+	}
+	const declaredFile = "components/" + knativeServingComponent + "/" + bom.DeclaredImagesFile
+	raw, err := recipes.FS.ReadFile(declaredFile)
+	if err != nil {
+		t.Fatalf("read %s: %v", declaredFile, err)
+	}
+	d, err := bom.ParseDeclaredImages(knativeServingComponent, raw)
+	if err != nil {
+		t.Fatalf("parse %s: %v", declaredFile, err)
+	}
+	entries, err := d.ValuesFor(func(p string) (any, bool) {
+		v, ok := values[p]
+		return v, ok
+	})
+	if err != nil {
+		t.Fatalf("%s: %v", declaredFile, err)
+	}
+	prefixes := map[string]string{
+		"Serving ": "Serving " + version + " manifest",
+		"Kourier ": "Kourier " + majorMinor(version) + " manifest",
+	}
+	found := map[string]int{}
+	for _, e := range entries {
+		for _, i := range e.Images {
+			for prefix, want := range prefixes {
+				if !strings.HasPrefix(i.Source, prefix) {
+					continue
+				}
+				found[prefix]++
+				if !strings.HasPrefix(i.Source, want) {
+					t.Errorf("%s declares %s from %q for Serving %s. Re-read the images at that release",
+						declaredFile, i.Image, i.Source, version)
+				}
+			}
+		}
+	}
+	for prefix := range prefixes {
+		if found[prefix] == 0 {
+			t.Errorf("%s declares no %simages", declaredFile, prefix)
+		}
+	}
+}
+
 // TestKnativeServingHealthCheckMatchesValues keeps the health check's
 // Deployment list equal to the Deployments the values file places, so a
 // Deployment added to one is not forgotten in the other. The values file also
@@ -209,11 +265,7 @@ func readKnativeServingValues(t *testing.T) map[string]any {
 
 // majorMinor returns "1.23" for "v1.23.1" or "1.23.0".
 func majorMinor(version string) string {
-	parts := strings.SplitN(strings.TrimPrefix(version, "v"), ".", 3)
-	if len(parts) < 2 {
-		return version
-	}
-	return parts[0] + "." + parts[1]
+	return strings.TrimPrefix(semver.MajorMinor("v"+strings.TrimPrefix(version, "v")), "v")
 }
 
 // healthCheckDeployments returns the names of every Deployment the health

@@ -106,6 +106,39 @@ type mirrorCandidate struct {
 	profileValues map[string]map[string]any
 }
 
+// componentValues returns the named component's profile values, which were
+// already overridden and lock-validated, or else its recipe values with the
+// mirror's value overrides applied.
+//
+// A values-load failure is deterministic and structural (a missing or
+// unreadable values file, or a provider-binding problem), not something a
+// retry fixes. Warning and continuing would skip rendering entirely, so the
+// component contributes zero images while Discover still succeeds. An air-gap
+// relocation would then omit them and the component would fail to pull in the
+// disconnected environment, where diagnosis is hardest. Fail closed, matching
+// the bundler.
+func (c *mirrorCandidate) componentValues(ctx context.Context, rec *recipe.RecipeResult, name string) (map[string]any, error) {
+	if values, ok := c.profileValues[name]; ok {
+		return values, nil
+	}
+	// The CLI root context carries no deadline, and a provider read that
+	// blocks, such as a values file on a stalled network mount, would
+	// otherwise hang discovery indefinitely.
+	valCtx, cancel := context.WithTimeout(ctx, defaults.FileReadTimeout)
+	values, err := rec.GetValuesForComponentWithContext(valCtx, name)
+	cancel()
+	if err != nil {
+		return nil, errors.PropagateOrWrap(err, errors.ErrCodeInternal,
+			fmt.Sprintf("failed to load values for component %q", name))
+	}
+	if err := component.ApplyMapOverrides(values, c.overrides[name]); err != nil {
+		return nil, errors.WrapWithContext(errors.ErrCodeInvalidRequest,
+			"failed to apply mirror value overrides", err,
+			map[string]any{logKeyComponent: name})
+	}
+	return values, nil
+}
+
 // Discover takes a loaded RecipeResult and returns a MirrorList by
 // rendering each component's chart and extracting images.
 //
@@ -115,13 +148,19 @@ type mirrorCandidate struct {
 // recipe carries no bound provider, reads fall back to the package-global
 // embedded provider inside recipe.GetManifestContentWithContext.
 //
+// Each component also contributes the images its images.yaml declares for the
+// chart version, vendored operator image or values it deploys, such as images its
+// operator launches at run time. An images.yaml that is unreadable or has no
+// matching entry is a warning on the component. A malformed one is a fatal
+// error.
+//
 // A component whose values cannot be hydrated is a fatal error, not a warning.
 // The returned MirrorList is a completeness claim — the full set of images an
 // operator relocates into a disconnected registry — and a component that fails
 // to hydrate renders nothing, so it would contribute zero images to an
 // otherwise successful result. Transient, per-component conditions (a failed
 // helm template, an unreadable manifest) remain warnings on the affected
-// ComponentImages; deterministic resolution failures do not.
+// ComponentImages. Deterministic value-resolution failures do not.
 func (l *Lister) Discover(ctx context.Context, rec *recipe.RecipeResult) (*MirrorList, error) {
 	if rec == nil {
 		return nil, errors.New(errors.ErrCodeInvalidRequest, "recipe is required")
@@ -162,7 +201,11 @@ func (l *Lister) Discover(ctx context.Context, rec *recipe.RecipeResult) (*Mirro
 				Type:      strings.ToLower(string(compRef.Type)),
 			}
 
-			var allImages []string
+			var (
+				allImages []string
+				renders   [][]byte
+				values    map[string]any
+			)
 
 			// Helm components with an external chart: render it and extract
 			// images. Manifest-only refs (neither chart nor source) have no
@@ -170,43 +213,9 @@ func (l *Lister) Discover(ctx context.Context, rec *recipe.RecipeResult) (*Mirro
 			// below, so invoking Helm with a fabricated chart name would only
 			// produce a spurious warning.
 			if compRef.Type == recipe.ComponentTypeHelm && compRef.HasExternalChart() {
-				values, prevalidated := candidate.profileValues[compRef.Name]
-				if !prevalidated {
-					// A values-load failure is deterministic and structural (a
-					// missing or unreadable values file, or a provider-binding
-					// problem), not something a retry fixes. Warning and
-					// continuing would skip rendering entirely, so the component
-					// contributes zero images while Discover still succeeds — an
-					// air-gap relocation would then omit them and the component
-					// would fail to pull in the disconnected environment, where
-					// diagnosis is hardest. Fail closed, matching
-					// prepareMirrorCandidate and the bundler.
-					// Bound the read: gctx may carry no deadline (the CLI
-					// root context does not), and a provider read that
-					// blocks — a values file on a stalled network mount —
-					// would otherwise hang discovery indefinitely. Cancel
-					// eagerly rather than deferring, so the timer is released
-					// before the render below rather than at goroutine exit.
-					valCtx, cancelVal := context.WithTimeout(gctx, defaults.FileReadTimeout)
-					var valErr error
-					values, valErr = rec.GetValuesForComponentWithContext(valCtx, compRef.Name)
-					cancelVal()
-					if valErr != nil {
-						return errors.PropagateOrWrap(valErr, errors.ErrCodeInternal,
-							fmt.Sprintf("failed to load values for component %q", compRef.Name))
-					}
-
-					// Profile-owned values were already overridden and lock-
-					// validated above. Other components apply the same
-					// canonical/alias-resolved override map here.
-					if applyErr := component.ApplyMapOverrides(
-						values, candidate.overrides[compRef.Name],
-					); applyErr != nil {
-						return errors.WrapWithContext(errors.ErrCodeInvalidRequest,
-							"failed to apply mirror value overrides",
-							applyErr,
-							map[string]any{logKeyComponent: compRef.Name})
-					}
+				var valErr error
+				if values, valErr = candidate.componentValues(gctx, rec, compRef.Name); valErr != nil {
+					return valErr
 				}
 
 				// Source-only refs omit the chart name; EffectiveChart
@@ -232,6 +241,7 @@ func (l *Lister) Discover(ctx context.Context, rec *recipe.RecipeResult) (*Mirro
 					ci.Warnings = append(ci.Warnings,
 						fmt.Sprintf("helm template failed: %v", renderErr))
 				} else {
+					renders = append(renders, rendered)
 					set, extractErr := bom.ExtractImageSetFromYAML(rendered)
 					if extractErr != nil {
 						if bom.IsInvalidStructuredImageDescriptor(extractErr) {
@@ -277,13 +287,25 @@ func (l *Lister) Discover(ctx context.Context, rec *recipe.RecipeResult) (*Mirro
 					}
 					var manifestErr error
 					allImages, manifestErr = extractManifestImages(
-						gctx, dp, allImages, &ci, compRef.Name, mPath, driverTarget, driverNotes,
+						gctx, dp, allImages, &renders, &ci, compRef.Name, mPath, driverTarget, driverNotes,
 					)
 					if manifestErr != nil {
 						return manifestErr
 					}
 				}
 			}
+
+			loadValues := func() (map[string]any, error) {
+				if values != nil {
+					return values, nil
+				}
+				return candidate.componentValues(gctx, rec, compRef.Name)
+			}
+			declared, declaredErr := declaredImages(gctx, dp, compRef, loadValues, allImages, renders, &ci)
+			if declaredErr != nil {
+				return declaredErr
+			}
+			allImages = append(allImages, declared...)
 
 			slices.Sort(allImages)
 			ci.Images = slices.Compact(allImages)
@@ -350,16 +372,17 @@ func (l *Lister) Discover(ctx context.Context, rec *recipe.RecipeResult) (*Mirro
 }
 
 // extractManifestImages reads a manifest file from the supplied DataProvider
-// and appends extracted images to the accumulator. Read and general parse
-// failures are recorded as warnings, as are driver images whose tag cannot be
-// resolved for the recipe's node OS; invalid structured image descriptors are
-// returned as errors so discovery cannot succeed with a known-incomplete image
-// set. A nil provider falls back to the package-global embedded provider inside
-// recipe.GetManifestContentWithContext.
+// and appends extracted images to the accumulator and its content to renders.
+// Read and general parse failures are recorded as warnings, as are driver
+// images whose tag cannot be resolved for the recipe's node OS; invalid
+// structured image descriptors are returned as errors so discovery cannot
+// succeed with a known-incomplete image set. A nil provider falls back to the
+// package-global embedded provider inside recipe.GetManifestContentWithContext.
 func extractManifestImages(
 	ctx context.Context,
 	dp recipe.DataProvider,
 	acc []string,
+	renders *[][]byte,
 	ci *ComponentImages,
 	compName, mPath string,
 	driverTarget bom.DriverTarget,
@@ -377,6 +400,7 @@ func extractManifestImages(
 			fmt.Sprintf("manifest read failed %s: %v", mPath, readErr))
 		return acc, nil
 	}
+	*renders = append(*renders, content)
 	set, extractErr := bom.ExtractImageSetFromYAML(content)
 	if extractErr != nil {
 		if bom.IsInvalidStructuredImageDescriptor(extractErr) {
@@ -506,20 +530,9 @@ func prepareMirrorCandidate(
 			continue
 		}
 
-		// Same bound as the unowned path in Discover: cancel eagerly rather
-		// than deferring, so timers do not accumulate across this loop.
-		valCtx, cancelVal := context.WithTimeout(ctx, defaults.FileReadTimeout)
-		values, valueErr := rec.GetValuesForComponentWithContext(valCtx, ref.Name)
-		cancelVal()
+		values, valueErr := candidate.componentValues(ctx, rec, ref.Name)
 		if valueErr != nil {
-			return nil, errors.PropagateOrWrap(valueErr, errors.ErrCodeInternal,
-				fmt.Sprintf("failed to load profile candidate values for component %q", ref.Name))
-		}
-		if applyErr := component.ApplyMapOverrides(values, overrides); applyErr != nil {
-			return nil, errors.WrapWithContext(errors.ErrCodeInvalidRequest,
-				"failed to apply mirror value overrides",
-				applyErr,
-				map[string]any{logKeyComponent: ref.Name})
+			return nil, valueErr
 		}
 		candidate.profileValues[ref.Name] = values
 	}
