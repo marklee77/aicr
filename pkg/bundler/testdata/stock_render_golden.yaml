@@ -52,7 +52,7 @@ a100-aks-ubuntu-training-kubeflow:
   010-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   010-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   010-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  010-gpu-operator/values.yaml: 8320474f55afaab762e8383dd0a918d7f62252e0451e552f687bb2eeafbbce01
+  010-gpu-operator/values.yaml: ad1efb4a1a5fe18da63f7ddea212f2e61a4ac861bac86a9fbd3c14c2e16b3ccd
   011-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   011-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -87,7 +87,7 @@ a100-aks-ubuntu-training-kubeflow:
   README.md: 5f9b5cb399137251b35c4632ac1a492b2cbf442877b5dcc52aaec5e49fc9b28a
   UPGRADING.md: 586033a7e8aa4e61b761d4ae2e6e88b9cd5c0bb3634bbe9f3c70fee2954f21cf
   bundle-info.yaml: fb196a62682a1b09a1bd1d50ddc17123b33eca4eb832d68851ed6976bf23cb1d
-  checksums.txt: 3ea267fa54399dbceedc5edda5803600144db790e2f0a8a467b11ddda537005f
+  checksums.txt: 60ab3fc75c2e9c4a62c3c4e0742fc9809b7179d85b15f9ffd85902851c43d918
   deploy.sh: 8d779afe107d794903106237adfb375711f0f38c3e26c2276f4bcd19d7157b42
   recipe.yaml: df0f5767a1e5dd298df53203c1eccd743d57b983cbd1430b1b662ed303c1f718
 a100-any:
@@ -118,7 +118,7 @@ a100-any:
   007-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   007-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   007-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  007-gpu-operator/values.yaml: 6cf4f34fd9e0ffd2e540519a7500780ffcb2fe54b0294e5271e5f518aa6c78bf
+  007-gpu-operator/values.yaml: 25b1963e8a0d6f97a606459ac84471077cb9c0836b7677941dac26dd8fca2628
   008-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   008-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   008-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -144,7 +144,7 @@ a100-any:
   README.md: 9bade6b66c1a242b3ea40bd86e867e85792ccf966f2e393902784f06ad503204
   UPGRADING.md: 90971feceb1796391040e063f356b92c675a485ef8938fe0fe1b0baca3d89f86
   bundle-info.yaml: 9ef467dc4f5278d7507a297c12c7773375c167dc4cb79b5ef4086fb6981d746a
-  checksums.txt: 3358aff323eacd5935f10beecfd7873908518d0b2248bb34f6360a089d14488c
+  checksums.txt: a98a73b882b9f28cb1b1b559dd4e9f6bad0d2c2f7beae3cc7a38086ceb40ae56
   deploy.sh: f3afe4eb13a954d712133035eb5beb320c4acef4a1c3219a09129b86b9312966
   recipe.yaml: 00c6bec6ce35f529f129e94a4fef82c097b991638814295e423d504719405af2
 a100-eks-ubuntu-training-kubeflow:
@@ -188,7 +188,7 @@ a100-eks-ubuntu-training-kubeflow:
   010-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   010-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   010-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  010-gpu-operator/values.yaml: f9bc767123bc057c5d8b89b1d3ecfb3ea2177bbb0400cc222ea4e54873563688
+  010-gpu-operator/values.yaml: ec8a4d858fba5e10bf520301d8a75d2ef5d503e0ccf14bbc1dea7f2e0d114789
   011-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   011-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -223,7 +223,7 @@ a100-eks-ubuntu-training-kubeflow:
   README.md: dc7724f1fad61be7a6c130feb930b6d6770cbe713aae95e3d93d8e7b951657d2
   UPGRADING.md: 81115ddbd179001eed4727a242c27e62550d92f5a09f17bd8ac7b0576b0a2559
   bundle-info.yaml: e863fe76ec2d3fc660172a5d7c21c16f6250ae8f030be9d9de2a871d289e536e
-  checksums.txt: 0a97fa43f4ff7acb3b05241503551cf6a4ac4ba5dfec1f776fff4a1af110349b
+  checksums.txt: b62bd4c25b9943d1e1df82552bb0f5a346b1c87c8b1e35015d6a0a7ccafa2ef1
   deploy.sh: 9f6fea7fc8568ab8837436b7ec9feebf259c0d92f8ae0d66a89d6d7d6c38aca9
   recipe.yaml: 6e65653b7e963e9dcf157947693d9ac199c8587079caa573a5782b8aa9bf616f
 a100-gke-cos-training-kubeflow:
@@ -264,11 +264,11 @@ a100-gke-cos-training-kubeflow:
   009-gpu-operator-pre/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   009-gpu-operator-pre/install.sh: 2d5622c9226209c3e6e88fa0156cd6adb2f6043f532ab85503b3fe1641337ead
   009-gpu-operator-pre/templates/gke-critical-pods-quota.yaml: 56d3c6cc356e0cef396bd21a048af53ce1dc97988fecd47152f5244d2305be7a
-  009-gpu-operator-pre/values.yaml: b9b7c7bcf9b1400e02812ee3e399985eae7d62a963b8fdea2e74720db24b9f45
+  009-gpu-operator-pre/values.yaml: 6835453f323baf0da51e6ddad6c12858beb0c30362b80dc901ca03d55bc81140
   010-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   010-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   010-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  010-gpu-operator/values.yaml: b9b7c7bcf9b1400e02812ee3e399985eae7d62a963b8fdea2e74720db24b9f45
+  010-gpu-operator/values.yaml: 6835453f323baf0da51e6ddad6c12858beb0c30362b80dc901ca03d55bc81140
   011-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   011-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -303,7 +303,7 @@ a100-gke-cos-training-kubeflow:
   README.md: 5850638c7d9815474062e7a690673bc72c99b005f36142e9b70dd411ac465e82
   UPGRADING.md: a0578607f6d8dd38c1cd5077778dc4dc21b4918bddf12538b3548e6509926fd6
   bundle-info.yaml: 4d269c7fa214a353da6a2ad4fc579a457f1ede689beda892056788aa92af1c7d
-  checksums.txt: 56cfb5a645df28d83275c99da7ffb7dc7d3c6f60794bcf2446572121036786fc
+  checksums.txt: d7eb2dfca7c2a8689c93051237d648b2ea5d227004736a2364e9b7a58871dea4
   deploy.sh: 70637d0eb2de1629336d45a229122cc25ed65bc4e111bfdcb51692efdf9d94d2
   recipe.yaml: 24c7dd7633b0397cf72ba9d4b075a4d86eacbf2e2f197718d9e7397fd361b449
 a100-oke-ubuntu-training-kubeflow:
@@ -339,7 +339,7 @@ a100-oke-ubuntu-training-kubeflow:
   008-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   008-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   008-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  008-gpu-operator/values.yaml: 4e313fe7f84d10f4ba143d8fcac3e491704dfde63c67261f2fa604a2343b9b9d
+  008-gpu-operator/values.yaml: d8399704848f5c6a47c5fd1cf7e650cb786e828ed633833526b83455daf730e0
   009-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   009-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   009-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -374,7 +374,7 @@ a100-oke-ubuntu-training-kubeflow:
   README.md: ea4453098a4c70544be296b21eecfadc638a10e0d97cc9a7fa20c4a2701c642c
   UPGRADING.md: a0578607f6d8dd38c1cd5077778dc4dc21b4918bddf12538b3548e6509926fd6
   bundle-info.yaml: 54065e1385fb088d3691153014ed275fd7cd127d09a91e3050651c2a86c024de
-  checksums.txt: 5ea9f7b054611e3671650408812da99d38143c0126b4ac3e26f253880a3aad79
+  checksums.txt: bdb0cd8341f6a1680b5ed9d941178c18f2904c253243c1b579a70333568de5a9
   deploy.sh: 554499ada0fe21b94623047eb3420a91e8c2c041e76c2e0dd911d2c7d32ae903
   recipe.yaml: 5558a7d6a3c981e2716d7adcfdc1ac3dbae6fa326bedc2d767dbc2bad182e8ec
 aks-ubuntu:
@@ -421,7 +421,7 @@ aks-ubuntu:
   010-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   010-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   010-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  010-gpu-operator/values.yaml: c4dbd40910d706ec1beee4616f2c01638660fdfbb38e9114519309453cf3be62
+  010-gpu-operator/values.yaml: 0863919e61064d8338c6bdb0eead1ae40907d21b36adfd502008c563404cb841
   011-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   011-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -447,7 +447,7 @@ aks-ubuntu:
   README.md: 2b133cca26a6b256b9aaa392569e077fc45ce9268493c0c466cef7dd8dbedca9
   UPGRADING.md: 942abb93a0601566c3991875e9e856bf579f41b22a995ab90ee3d831aebb9783
   bundle-info.yaml: 215b37ee72a438f39ae24ab2714ad7044bcec601dfa36878393bd878cbd935c5
-  checksums.txt: 1df47e4895a4c5313a707f1a42533d833d292ff87d60995b070237b26d5f293a
+  checksums.txt: 62245cc7b39dfe9c74724f465fecc40faff4be52eeeaab465645a0b7f27bdd3e
   deploy.sh: cb5032291fba69d55685f197101c745dc716534d6690ee34ce70c6eb4167a8dc
   recipe.yaml: c99aaa7b9ef43204878c33cc5b92e2f6b9666c7504e70c1ea30d5d511d60534a
 b200-any:
@@ -478,7 +478,7 @@ b200-any:
   007-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   007-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   007-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  007-gpu-operator/values.yaml: 6cf4f34fd9e0ffd2e540519a7500780ffcb2fe54b0294e5271e5f518aa6c78bf
+  007-gpu-operator/values.yaml: 25b1963e8a0d6f97a606459ac84471077cb9c0836b7677941dac26dd8fca2628
   008-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   008-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   008-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -504,7 +504,7 @@ b200-any:
   README.md: 6dcfbd21ce8674db97d3ea6ae7609710f55b95ab8374e365f925d63680867f32
   UPGRADING.md: 90971feceb1796391040e063f356b92c675a485ef8938fe0fe1b0baca3d89f86
   bundle-info.yaml: 2801e2fec292f5171b4e037ecfb7e946a55730762f64bcc26d772555b46ddc18
-  checksums.txt: e60bb456065d36a684e0d7d7b92664917db551bda3dd9dc10a944e9bef8e4ded
+  checksums.txt: d8fc02827d5ef61d01b5eb9c7c278818f2068345c866a71c7c7b35be3a09eb23
   deploy.sh: f3afe4eb13a954d712133035eb5beb320c4acef4a1c3219a09129b86b9312966
   recipe.yaml: fcff45e41427068af1d139379f54fecf8a74dd3ed644346bc1bf81ca9f6ea354
 b200-gke-cos-inference-dynamo:
@@ -568,11 +568,11 @@ b200-gke-cos-inference-dynamo:
   014-gpu-operator-pre/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   014-gpu-operator-pre/install.sh: 2d5622c9226209c3e6e88fa0156cd6adb2f6043f532ab85503b3fe1641337ead
   014-gpu-operator-pre/templates/gke-critical-pods-quota.yaml: 56d3c6cc356e0cef396bd21a048af53ce1dc97988fecd47152f5244d2305be7a
-  014-gpu-operator-pre/values.yaml: 3a49a05d5babb1a72097ef2c25d8ff33242d1e12f59f63fcd7fcec07d9470f1a
+  014-gpu-operator-pre/values.yaml: ebca11c6e3d66b56ccd7fb0fc8a5923c2a53000eadf2f3a6233a3bc00b0b3c83
   015-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   015-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   015-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  015-gpu-operator/values.yaml: 3a49a05d5babb1a72097ef2c25d8ff33242d1e12f59f63fcd7fcec07d9470f1a
+  015-gpu-operator/values.yaml: ebca11c6e3d66b56ccd7fb0fc8a5923c2a53000eadf2f3a6233a3bc00b0b3c83
   016-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   016-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   016-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -602,7 +602,7 @@ b200-gke-cos-inference-dynamo:
   README.md: c77708849496f5c4e933988363e9c222c70d1c52f71bed6f0906083af9bbd2c2
   UPGRADING.md: d0285f8996843d26acc8de3e83c277143b899c5e1dcc646d3053b94abcaced43
   bundle-info.yaml: e4df7fc13a6337ca628c147047c6c9c1491e4779e32b8b41da41e88ed7846a56
-  checksums.txt: def5eeadfc615ddf07d7e57f31c4e23ee04c7fd4fc59b589bec927525bc62196
+  checksums.txt: 9892af57f8a920bf6680cba4c23d75d77801e5686646ad9988eb33813b49bc58
   deploy.sh: 0eef0c0ae12d7500822fe1935fc774a99971a69194b43cea60c4a9dfc41e01c5
   recipe.yaml: a91d6071f8be9d5afff8a2d7e3598ea6370763a8a8cd7c60559f93a464051495
 b200-gke-cos-training-kubeflow:
@@ -643,11 +643,11 @@ b200-gke-cos-training-kubeflow:
   009-gpu-operator-pre/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   009-gpu-operator-pre/install.sh: 2d5622c9226209c3e6e88fa0156cd6adb2f6043f532ab85503b3fe1641337ead
   009-gpu-operator-pre/templates/gke-critical-pods-quota.yaml: 56d3c6cc356e0cef396bd21a048af53ce1dc97988fecd47152f5244d2305be7a
-  009-gpu-operator-pre/values.yaml: 3a49a05d5babb1a72097ef2c25d8ff33242d1e12f59f63fcd7fcec07d9470f1a
+  009-gpu-operator-pre/values.yaml: ebca11c6e3d66b56ccd7fb0fc8a5923c2a53000eadf2f3a6233a3bc00b0b3c83
   010-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   010-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   010-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  010-gpu-operator/values.yaml: 3a49a05d5babb1a72097ef2c25d8ff33242d1e12f59f63fcd7fcec07d9470f1a
+  010-gpu-operator/values.yaml: ebca11c6e3d66b56ccd7fb0fc8a5923c2a53000eadf2f3a6233a3bc00b0b3c83
   011-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   011-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -682,7 +682,7 @@ b200-gke-cos-training-kubeflow:
   README.md: 28c623b8894e6e0e2e8b777bf03573a9e81c812bcbb502c086fb983886dc6136
   UPGRADING.md: a0578607f6d8dd38c1cd5077778dc4dc21b4918bddf12538b3548e6509926fd6
   bundle-info.yaml: cbd6ea57a5923386766ad7d49dc38bfad57b25dce8361e5878292bc0a24ec7c6
-  checksums.txt: 1799b4305f3a26986dad5f00b706a82ecdb31c2286ab456d56a1c1bd63d017f8
+  checksums.txt: 72d6f9e75912be2b9a17752c3fe199d748c90bbc4eaba8db4a9381da881e1282
   deploy.sh: 70637d0eb2de1629336d45a229122cc25ed65bc4e111bfdcb51692efdf9d94d2
   recipe.yaml: 30ba7e70cec990cd0b166b6f09fd88a58c174b6729b7069bc1ad16e3a3808da0
 b300-any:
@@ -713,7 +713,7 @@ b300-any:
   007-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   007-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   007-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  007-gpu-operator/values.yaml: 6cf4f34fd9e0ffd2e540519a7500780ffcb2fe54b0294e5271e5f518aa6c78bf
+  007-gpu-operator/values.yaml: 25b1963e8a0d6f97a606459ac84471077cb9c0836b7677941dac26dd8fca2628
   008-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   008-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   008-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -739,7 +739,7 @@ b300-any:
   README.md: 6b6e3803226881408c0bd2c25ae5e3c53c8fd882927fa097e6aa2a9c02111fdc
   UPGRADING.md: 90971feceb1796391040e063f356b92c675a485ef8938fe0fe1b0baca3d89f86
   bundle-info.yaml: 45e1769b2b2d6ea0dd2544197f25fe84120b8b99af62eed4b193e9c0eb31cadb
-  checksums.txt: a9de5d58d7e762f73b197a524c9f9ee59709cf3310edd1ff67a3fcb2bd8cb739
+  checksums.txt: bd833ad51930a0d4f928cbb20be293c46109afe6b9587596d4e6f4d6ae287de0
   deploy.sh: f3afe4eb13a954d712133035eb5beb320c4acef4a1c3219a09129b86b9312966
   recipe.yaml: dd6a7d995a63200bdabbdd95013b406f6727bddc716560ffa604fd654dd025cd
 b300-mk8s-ubuntu-inference-dynamo:
@@ -763,7 +763,7 @@ b300-mk8s-ubuntu-inference-dynamo:
   005-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   005-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   005-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  005-gpu-operator/values.yaml: 01a052e3d4ce02f4908d95bfcfe3035fbc10e752931e4c8c2d5972724a5b9ffe
+  005-gpu-operator/values.yaml: 404be5326fbc6680d0b4aea01b81a3b79668656b3f5e846c7b5430d2cd7f2703
   006-nvidia-dra-driver-gpu/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   006-nvidia-dra-driver-gpu/install.sh: de3850a471fce9565ff715d9dee990b48ec22c474a7065e499234c090d0cb167
   006-nvidia-dra-driver-gpu/upstream.env: fc1019a4630e9d067748cfa7cc1ac5fbb62e7374485dbdd87a69c2db3dd0dc5e
@@ -779,7 +779,7 @@ b300-mk8s-ubuntu-inference-dynamo:
   README.md: e8b285223392c6bfd5ed190d68d608b82732458ce5d4cc978b2e2cd40057403e
   UPGRADING.md: a0670cc7e75b19b1b58d0bfa800aed8e0ddc3c44b6de8c2ba7290c015093876f
   bundle-info.yaml: d9a5ff958aaaf16275a13aaa4ddf1cbab53027c01fe7f015a4621c2a5ded80ee
-  checksums.txt: 70be83dba31c01c538477958a8de60a01ac5c2b8b8db9bd369e9a09634f7c2de
+  checksums.txt: 286ac969819f18dd5d65aeab62d683c8124758f98618ca28f65d9df3f6df1a21
   deploy.sh: 2265e2bd8ebedd30df70b9630ca4ed3a372e4ad9e734e4595eb83b353263519f
   recipe.yaml: d60ebe2a6b402876058e678ef0a42f41c544d8604d6cf44b1c800fd7aea380e5
 bcm-inference:
@@ -834,7 +834,7 @@ bcm-inference:
   012-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   012-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   012-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  012-gpu-operator/values.yaml: 6cf4f34fd9e0ffd2e540519a7500780ffcb2fe54b0294e5271e5f518aa6c78bf
+  012-gpu-operator/values.yaml: 25b1963e8a0d6f97a606459ac84471077cb9c0836b7677941dac26dd8fca2628
   013-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   013-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   013-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -860,7 +860,7 @@ bcm-inference:
   README.md: 1010ea8b3b871b772cfa9d992b19db96e4a335ab0d88534f7219bcbce8857cc1
   UPGRADING.md: f1ef28deece8ed28a3ce7d42527cf4fd017808e1b75148baa444b200b3ebeb2c
   bundle-info.yaml: f5fcdd2ffdd191c24ea953594fd013b0d616434e6a1463c76749c7093232b6cb
-  checksums.txt: b1f87519f7334495e9d6317a6a4ef32e81b7c080c21c93022c68730bab13aa34
+  checksums.txt: 1de0e5857ad10eb796dca9130b8edf0b462280f8722fcaa6dff44aa43f1d7006
   deploy.sh: 91dffac49142dfb3f5ba7f93d3c1c112b16229408e347d4787e5c0b2068c0392
   recipe.yaml: b4db6ed1ab07876cb8c4c9e5052ba9da60aed9db985b8cd3dd23a79da1d572ec
 eks-ubuntu:
@@ -899,7 +899,7 @@ eks-ubuntu:
   009-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   009-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   009-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  009-gpu-operator/values.yaml: 6cf4f34fd9e0ffd2e540519a7500780ffcb2fe54b0294e5271e5f518aa6c78bf
+  009-gpu-operator/values.yaml: 25b1963e8a0d6f97a606459ac84471077cb9c0836b7677941dac26dd8fca2628
   010-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   010-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   010-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -925,7 +925,7 @@ eks-ubuntu:
   README.md: adc8886ef844d7621f7963f988ac9816aa2cfaed37ae092c57949c39e6c2b913
   UPGRADING.md: 7cc08d2ac293d191cd59a74e57aa96742ae321ebc049b80e1002c762d49ada08
   bundle-info.yaml: 7ca06e89585f4293eae3ed94218aa6a3f7cda91040e6792041aa6dea57032cc9
-  checksums.txt: adb3d5b5ec2a8d56e1eb290b0e451b926e447a6f077765155a23ac42a8272c46
+  checksums.txt: 1da8c61a6adab5dfff8add02ed272ffd57384de32a6e215ad2f6bb92d5cd3120
   deploy.sh: 860f070271d05ec31b70b7be573f585fad633e4a6d3852c7a97e84ab8704b652
   recipe.yaml: 6e1594f508999d0286f90e5f7fd0bd2a0a14ca2fda2d3050adbe199f3aa0e49e
 gb10-nvke-ubuntu-inference-dynamo:
@@ -979,7 +979,7 @@ gb10-nvke-ubuntu-inference-dynamo:
   012-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   012-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   012-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  012-gpu-operator/values.yaml: 3419be447946cb92d6eac78914e3da6766a4cda0354499796c6ccf09bacd1d8a
+  012-gpu-operator/values.yaml: 355ecbc3302207a4808a407abbc4093e94f12a170cfe609524038c70e74b5778
   013-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   013-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   013-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -1009,7 +1009,7 @@ gb10-nvke-ubuntu-inference-dynamo:
   README.md: e0b334a320c1c35840edc53af70237776ac764f41d4b1984c3e3b3ce8916e7d8
   UPGRADING.md: d0285f8996843d26acc8de3e83c277143b899c5e1dcc646d3053b94abcaced43
   bundle-info.yaml: 92aa28d4e03c3cfaaece1fb2a1cf30544754140b86cdfdef3124ddbc79453681
-  checksums.txt: cb9c0e251a19003e80273642b6439197fb8be080e22528bb1630f1898196bc0a
+  checksums.txt: 575f890b881397c5ec8c4ee23306606678849a1f462691eeebe2c48e24794f00
   deploy.sh: 5c470df8b0838c3cabc38cb959c51c83fa9d098b22f63d252d95c950cd8f8e03
   recipe.yaml: bd2b2590b43af12ba43f29d4f56c8e7c63012e26a8f8ed02ff7bc1a48e85dbdb
 gb10-nvke-ubuntu-training-kubeflow:
@@ -1040,7 +1040,7 @@ gb10-nvke-ubuntu-training-kubeflow:
   007-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   007-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   007-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  007-gpu-operator/values.yaml: 3419be447946cb92d6eac78914e3da6766a4cda0354499796c6ccf09bacd1d8a
+  007-gpu-operator/values.yaml: 355ecbc3302207a4808a407abbc4093e94f12a170cfe609524038c70e74b5778
   008-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   008-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   008-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -1084,7 +1084,7 @@ gb10-nvke-ubuntu-training-kubeflow:
   README.md: f1408351670d5e7167956d93f291e446f53221d4757c89f4d561f0daeeae89fe
   UPGRADING.md: 615101b96514caff51b99330944423605184464ded63f84286e7f9da7c555c6a
   bundle-info.yaml: 367372ef6b8a1ed1a2940b67ec9221277009938e1b07be1a5de5475da3725110
-  checksums.txt: f7800c3a3aeefd872d54a0ed9c67d83e28e5c14d82718f4d59199de5fda8ffb7
+  checksums.txt: 3d063cf11ca8438bd1f8245ac968a2ba89d8dcb740ffe8463f2612b49ba7d32c
   deploy.sh: e9e4441f6519450feb6c9eedad6bdcf445371521e0be63b49ff1e114ef7d8d17
   recipe.yaml: c71e391742470df0bfbb37f519455f2941be589838203ec230875c747468c21e
 gb200-any:
@@ -1115,7 +1115,7 @@ gb200-any:
   007-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   007-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   007-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  007-gpu-operator/values.yaml: 6cf4f34fd9e0ffd2e540519a7500780ffcb2fe54b0294e5271e5f518aa6c78bf
+  007-gpu-operator/values.yaml: 25b1963e8a0d6f97a606459ac84471077cb9c0836b7677941dac26dd8fca2628
   008-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   008-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   008-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -1141,7 +1141,7 @@ gb200-any:
   README.md: 34440989c459fc2a27809c77687124c923c294929ddfaacdf365d00a0a555f57
   UPGRADING.md: 90971feceb1796391040e063f356b92c675a485ef8938fe0fe1b0baca3d89f86
   bundle-info.yaml: 37dfc03bfcfd70e4b4061eb7ab33a05ac2b044e43d6cfb36ec98a9c6ef90eed3
-  checksums.txt: be9be04a07c006ee30c821d8cce6b8e1dd4fb1f6923a0912151a5f29f7701bb6
+  checksums.txt: eea0ec17cbce7656abc4ea1e87f52009fb772f46c2e9fd7c685f709e12e4b952
   deploy.sh: f3afe4eb13a954d712133035eb5beb320c4acef4a1c3219a09129b86b9312966
   recipe.yaml: dd162cad9ceccd460abbd4a972a7d26370991cb59ef127e14546e100e8a3e87a
 gb200-eks-amazonlinux-inference:
@@ -1200,11 +1200,11 @@ gb200-eks-amazonlinux-inference:
   013-gpu-operator-pre/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   013-gpu-operator-pre/install.sh: 2d5622c9226209c3e6e88fa0156cd6adb2f6043f532ab85503b3fe1641337ead
   013-gpu-operator-pre/templates/kernel-module-params.yaml: 9388844f3e8010902aece92a17e2a9cbba2e04b26d38e1a98a5c476c23c6cab4
-  013-gpu-operator-pre/values.yaml: c333cbef0dd1b670b87d8ae48699e202658801291abd446f5dcbe21d4d135c95
+  013-gpu-operator-pre/values.yaml: 02acbe4771fa6e54d9a233cdacce7af7f3823442a8912c2401156bfa4d7f8e0e
   014-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   014-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   014-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  014-gpu-operator/values.yaml: c333cbef0dd1b670b87d8ae48699e202658801291abd446f5dcbe21d4d135c95
+  014-gpu-operator/values.yaml: 02acbe4771fa6e54d9a233cdacce7af7f3823442a8912c2401156bfa4d7f8e0e
   015-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   015-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   015-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -1230,7 +1230,7 @@ gb200-eks-amazonlinux-inference:
   README.md: 425b04e49944efa164992b0600eb5703928a582c7a495e042a1de43864c274f3
   UPGRADING.md: 24ac7e813a843fc1b5bc2798418a517a70d3f5a809f7a4593aff29414fb3846e
   bundle-info.yaml: eacbb1000c7eed01c0a02e283d282a2bc3987da625359d9d93854477749c8f9f
-  checksums.txt: 428e4664551edc477f20ae3f5f5307cd2c858ac8fe431c43346b841e65410058
+  checksums.txt: c6ebb704a962d53dbdedcb4bcfc446b864377848a9c46569ec98ee3c682ef06c
   deploy.sh: 4187eaebc6605ef81e5963495d1e112cab1d0d79b75a866ac953d9832ab80713
   recipe.yaml: ba55f8ca6bf4eeacfa3e94807c3e18496bc5c773836252b25f84744c34221729
 gb200-eks-ubuntu-inference-dynamo:
@@ -1298,11 +1298,11 @@ gb200-eks-ubuntu-inference-dynamo:
   015-gpu-operator-pre/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   015-gpu-operator-pre/install.sh: 2d5622c9226209c3e6e88fa0156cd6adb2f6043f532ab85503b3fe1641337ead
   015-gpu-operator-pre/templates/kernel-module-params.yaml: 9388844f3e8010902aece92a17e2a9cbba2e04b26d38e1a98a5c476c23c6cab4
-  015-gpu-operator-pre/values.yaml: d24c8eb6946ff472ce9ddfb5a1a0e548c8df1a5a861e13f60c121bac11ea521b
+  015-gpu-operator-pre/values.yaml: 9cf72d88edcdcb8e264cdce121d427931cf1378d42a540cb60326cfb9004a8eb
   016-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   016-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   016-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  016-gpu-operator/values.yaml: d24c8eb6946ff472ce9ddfb5a1a0e548c8df1a5a861e13f60c121bac11ea521b
+  016-gpu-operator/values.yaml: 9cf72d88edcdcb8e264cdce121d427931cf1378d42a540cb60326cfb9004a8eb
   017-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   017-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   017-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -1332,7 +1332,7 @@ gb200-eks-ubuntu-inference-dynamo:
   README.md: 2b8437aa9b46b900ce6989a79ee08de956763b71391307081b8d7e5e499b784d
   UPGRADING.md: 2d2c15391f062be1fe0afea56a9018fae0a24ae66d85ca2f0383ceb5e1348fa6
   bundle-info.yaml: ce3ec8610fa250f42810a84e39208ec5c2880fda915621115a5a18bca2b238f9
-  checksums.txt: e0a8e364a65f69d5bb56f6ffd791b6a0cb5ac135b55fdf5baf8469b2155e5be2
+  checksums.txt: e3997f4f7bdc828ec53e034b6b2a25f67c663fab67bf130f47678e1d5c560312
   deploy.sh: 212fc08a28e10cd728ee970b3b95f14a4e1921798819e88c08e2b71eee30d486
   recipe.yaml: a16ab140e2ce6262267d4936e1dd8e4bccdc83423fca25fd2236be240be18a9a
 gb200-eks-ubuntu-training-kubeflow:
@@ -1377,11 +1377,11 @@ gb200-eks-ubuntu-training-kubeflow:
   010-gpu-operator-pre/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   010-gpu-operator-pre/install.sh: 2d5622c9226209c3e6e88fa0156cd6adb2f6043f532ab85503b3fe1641337ead
   010-gpu-operator-pre/templates/kernel-module-params.yaml: 9388844f3e8010902aece92a17e2a9cbba2e04b26d38e1a98a5c476c23c6cab4
-  010-gpu-operator-pre/values.yaml: 56eddfde293e293f4ef7572f9106ad6d12a78a140b9a47ea79a4ca1a0467294c
+  010-gpu-operator-pre/values.yaml: 661ba699f1ded5861a672d4e00403bc776f9aac0618f1a389436a6c8a733e911
   011-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   011-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  011-gpu-operator/values.yaml: 56eddfde293e293f4ef7572f9106ad6d12a78a140b9a47ea79a4ca1a0467294c
+  011-gpu-operator/values.yaml: 661ba699f1ded5861a672d4e00403bc776f9aac0618f1a389436a6c8a733e911
   012-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   012-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   012-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -1416,7 +1416,7 @@ gb200-eks-ubuntu-training-kubeflow:
   README.md: d631c465af5261fd71ebfb0e0937215196b490403824125aaefb636cf7b7672a
   UPGRADING.md: 81115ddbd179001eed4727a242c27e62550d92f5a09f17bd8ac7b0576b0a2559
   bundle-info.yaml: e4c46921230c254ad346ebe36cc582b2f0baf982c15d01c77b260d7a2d55be63
-  checksums.txt: 755f8c2f53847aeb1ac2e1bfaf3acc0271db03c8b89fd1af2d3136055ab905b0
+  checksums.txt: 3f9d4f5400f623a266651ba017f9222f43b6f76ea94ef9bb77401d2bb82d12ca
   deploy.sh: 9f6fea7fc8568ab8837436b7ec9feebf259c0d92f8ae0d66a89d6d7d6c38aca9
   recipe.yaml: 48c448f1d25f3d09513f7893631228e39fb2847b8da83ac439c3bf3c63d09c64
 gb200-eks-ubuntu-training-slurm:
@@ -1461,11 +1461,11 @@ gb200-eks-ubuntu-training-slurm:
   010-gpu-operator-pre/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   010-gpu-operator-pre/install.sh: 2d5622c9226209c3e6e88fa0156cd6adb2f6043f532ab85503b3fe1641337ead
   010-gpu-operator-pre/templates/kernel-module-params.yaml: 9388844f3e8010902aece92a17e2a9cbba2e04b26d38e1a98a5c476c23c6cab4
-  010-gpu-operator-pre/values.yaml: 56eddfde293e293f4ef7572f9106ad6d12a78a140b9a47ea79a4ca1a0467294c
+  010-gpu-operator-pre/values.yaml: 661ba699f1ded5861a672d4e00403bc776f9aac0618f1a389436a6c8a733e911
   011-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   011-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  011-gpu-operator/values.yaml: 56eddfde293e293f4ef7572f9106ad6d12a78a140b9a47ea79a4ca1a0467294c
+  011-gpu-operator/values.yaml: 661ba699f1ded5861a672d4e00403bc776f9aac0618f1a389436a6c8a733e911
   012-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   012-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   012-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -1509,7 +1509,7 @@ gb200-eks-ubuntu-training-slurm:
   README.md: 63ffbc5ad7ed871aa7d463169f5be1260368fe87d103e0c82e05018a8fdfc764
   UPGRADING.md: 7560473c0c03ec088d1d0203f9f7c99b0829c25e8ca25d3b75c4311b5ed4329b
   bundle-info.yaml: 5f3b72e9624fd1d9ec45096b932c4bde7e3ba8620061fadc0fa34d13cb3339e6
-  checksums.txt: 5da7fc40b5c9751827590f07f26bb09127e755f0ab94fe174a3b68e73f851d2a
+  checksums.txt: fc9d5f78927673b2bf3bf2360420b9e9e310515312314e1381f4a36af7f310e4
   deploy.sh: bef08882eafd47a1adefe5a6d101da276bcfb9f9e82b94112b6e39733fdbd1f4
   recipe.yaml: b45e911969b65669529363974350b81e4cd368ba1fa12e90bdb0b661ef44d190
 gb200-gke-cos-inference-dynamo:
@@ -1579,11 +1579,11 @@ gb200-gke-cos-inference-dynamo:
   015-gpu-operator-pre/install.sh: 2d5622c9226209c3e6e88fa0156cd6adb2f6043f532ab85503b3fe1641337ead
   015-gpu-operator-pre/templates/gke-critical-pods-quota.yaml: 56d3c6cc356e0cef396bd21a048af53ce1dc97988fecd47152f5244d2305be7a
   015-gpu-operator-pre/templates/kernel-module-params.yaml: 9388844f3e8010902aece92a17e2a9cbba2e04b26d38e1a98a5c476c23c6cab4
-  015-gpu-operator-pre/values.yaml: c5b57d3cc3ab7c8e5110f173df59f2fd992b010759346feaade06c555a974fe6
+  015-gpu-operator-pre/values.yaml: 09e4f439b28696b42d7efdcbffc6f3f8e7a576ec209e0007f8d4fe640533cd1b
   016-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   016-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   016-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  016-gpu-operator/values.yaml: c5b57d3cc3ab7c8e5110f173df59f2fd992b010759346feaade06c555a974fe6
+  016-gpu-operator/values.yaml: 09e4f439b28696b42d7efdcbffc6f3f8e7a576ec209e0007f8d4fe640533cd1b
   017-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   017-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   017-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -1618,7 +1618,7 @@ gb200-gke-cos-inference-dynamo:
   README.md: 3951913756be0443a45b2d49e33026f9c8f59e2c57cf253cc3579f5bc6cd470d
   UPGRADING.md: d0285f8996843d26acc8de3e83c277143b899c5e1dcc646d3053b94abcaced43
   bundle-info.yaml: fb92d5457de63a5c79fc21e20bcc7b85db1bf199dff9d1d2cc9108567240e825
-  checksums.txt: df269b0d43ab66b2ea40a8a799676cd92121a443adcaef712a4c95b789d39f94
+  checksums.txt: 99e59b1f644687ae1cc2d2d22c83f8f46d9ce5f7e2d0a542f937eb8fdcc8b448
   deploy.sh: ffe710cfbe3560abe9751a81721039d95eca23e4ca2ae831730430ee575493f6
   recipe.yaml: fd449c69de97fa5756ad70663f8fb7ec22b1064ba7302bee1fca02a3946db4db
 gb200-gke-cos-training-kubeflow:
@@ -1665,11 +1665,11 @@ gb200-gke-cos-training-kubeflow:
   010-gpu-operator-pre/install.sh: 2d5622c9226209c3e6e88fa0156cd6adb2f6043f532ab85503b3fe1641337ead
   010-gpu-operator-pre/templates/gke-critical-pods-quota.yaml: 56d3c6cc356e0cef396bd21a048af53ce1dc97988fecd47152f5244d2305be7a
   010-gpu-operator-pre/templates/kernel-module-params.yaml: 9388844f3e8010902aece92a17e2a9cbba2e04b26d38e1a98a5c476c23c6cab4
-  010-gpu-operator-pre/values.yaml: c5b57d3cc3ab7c8e5110f173df59f2fd992b010759346feaade06c555a974fe6
+  010-gpu-operator-pre/values.yaml: 09e4f439b28696b42d7efdcbffc6f3f8e7a576ec209e0007f8d4fe640533cd1b
   011-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   011-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  011-gpu-operator/values.yaml: c5b57d3cc3ab7c8e5110f173df59f2fd992b010759346feaade06c555a974fe6
+  011-gpu-operator/values.yaml: 09e4f439b28696b42d7efdcbffc6f3f8e7a576ec209e0007f8d4fe640533cd1b
   012-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   012-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   012-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -1705,7 +1705,7 @@ gb200-gke-cos-training-kubeflow:
   README.md: 617221c00f279a02ccec0cbc65cf0cf54ddc3aa5ea4b9fecfd109d3983cb6d02
   UPGRADING.md: a0578607f6d8dd38c1cd5077778dc4dc21b4918bddf12538b3548e6509926fd6
   bundle-info.yaml: b438831193dfcf0bdbe0b052ba4198db0f2c29d9738f94f3b315b77f1eb711c7
-  checksums.txt: bc539154ed878d267b6c80f9119481199036059600c3cd3f2ae301f3bc4e81b8
+  checksums.txt: 0ea5045878438221655b932b5d7f33128340ffd3e9a98c3e84b86f0f4c2ef5ef
   deploy.sh: 3edddedda69b972ddac6358862a22be1ef912dc305379d53792f3a092660588e
   recipe.yaml: 00f32b689046228435d06e95390c327ce649c85eb2fd8d189663fe95aa022f31
 gb200-gke-cos-training-slurm:
@@ -1752,11 +1752,11 @@ gb200-gke-cos-training-slurm:
   010-gpu-operator-pre/install.sh: 2d5622c9226209c3e6e88fa0156cd6adb2f6043f532ab85503b3fe1641337ead
   010-gpu-operator-pre/templates/gke-critical-pods-quota.yaml: 56d3c6cc356e0cef396bd21a048af53ce1dc97988fecd47152f5244d2305be7a
   010-gpu-operator-pre/templates/kernel-module-params.yaml: 9388844f3e8010902aece92a17e2a9cbba2e04b26d38e1a98a5c476c23c6cab4
-  010-gpu-operator-pre/values.yaml: c5b57d3cc3ab7c8e5110f173df59f2fd992b010759346feaade06c555a974fe6
+  010-gpu-operator-pre/values.yaml: 09e4f439b28696b42d7efdcbffc6f3f8e7a576ec209e0007f8d4fe640533cd1b
   011-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   011-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  011-gpu-operator/values.yaml: c5b57d3cc3ab7c8e5110f173df59f2fd992b010759346feaade06c555a974fe6
+  011-gpu-operator/values.yaml: 09e4f439b28696b42d7efdcbffc6f3f8e7a576ec209e0007f8d4fe640533cd1b
   012-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   012-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   012-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -1800,7 +1800,7 @@ gb200-gke-cos-training-slurm:
   README.md: cb76c00950bbc5c7079b4b27fa1812b3627e099e9e7565e042a864979db1bd25
   UPGRADING.md: 517ae1b08f8b1ca546b4b5f533521f53993a4579571ceaae2b312a4ca6498a50
   bundle-info.yaml: 1f16cef28b933234b18d1055483cf803d88a0b4dbb4e619284c1ef5e412b4415
-  checksums.txt: 1e6f8d777a3e0201c491c595aa103777caec223bffb0ab735d04db6ef8c7cc2a
+  checksums.txt: 19796baa56524ac7b1f745acba530c700db3ff3a546d42b1d32c8ae0423568b8
   deploy.sh: 2110682552472b15a081a2b3c6d50b805f094e4ed206115702b63515b2c7ba67
   recipe.yaml: ec4f851cc4ad41866fdc615e984ecedd230c53d95aabd3507c4f057672fe448d
 gb200-nvke-ubuntu-inference-dynamo:
@@ -1854,7 +1854,7 @@ gb200-nvke-ubuntu-inference-dynamo:
   012-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   012-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   012-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  012-gpu-operator/values.yaml: 87eac91a4e5785440f02d5e216d876c069735840e118a123ad8640d4608b8d17
+  012-gpu-operator/values.yaml: 2fcf4aeee7bf04dd2f9aa7ea94e1e421e463e97d3dec02708ad6a9fc63c40df6
   013-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   013-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   013-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -1884,7 +1884,7 @@ gb200-nvke-ubuntu-inference-dynamo:
   README.md: 0ea2b44b69ee700457ac1d474c1d985ca8ed461063ca1cd3135d25479ad1ca49
   UPGRADING.md: d0285f8996843d26acc8de3e83c277143b899c5e1dcc646d3053b94abcaced43
   bundle-info.yaml: 32524b8b2902870a63f34392d852910daf754c97d7bd1cbd8cd019b27fbc0140
-  checksums.txt: 08e78febd12e91846f3f6eef12dc2189e7222707b9f7444879c44c7ab8b19135
+  checksums.txt: 575b770b87077017d19f5534fa6f88c9657a9fb7639d5659e1176f59296fcada
   deploy.sh: b36c7b4fdd7d8801764610ca4853046995ce37f7d0cec1002c86d2d32bec733d
   recipe.yaml: e22aa8988cb02d2301dd200b1c9342758d0362f0a2ed814039bb51de0919f39f
 gb200-nvke-ubuntu-training-kubeflow:
@@ -1930,11 +1930,11 @@ gb200-nvke-ubuntu-training-kubeflow:
   010-gpu-operator-pre/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   010-gpu-operator-pre/install.sh: 2d5622c9226209c3e6e88fa0156cd6adb2f6043f532ab85503b3fe1641337ead
   010-gpu-operator-pre/templates/kernel-module-params.yaml: 9388844f3e8010902aece92a17e2a9cbba2e04b26d38e1a98a5c476c23c6cab4
-  010-gpu-operator-pre/values.yaml: d505e85f86c4ca9bad0c5323fff31d0b03ef1e5619ea2776d771f3268703083b
+  010-gpu-operator-pre/values.yaml: cc2cec17a105d0df4354d71b72b8707c955739180c8cec2af17266232cdf4d67
   011-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   011-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  011-gpu-operator/values.yaml: d505e85f86c4ca9bad0c5323fff31d0b03ef1e5619ea2776d771f3268703083b
+  011-gpu-operator/values.yaml: cc2cec17a105d0df4354d71b72b8707c955739180c8cec2af17266232cdf4d67
   012-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   012-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   012-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -1974,7 +1974,7 @@ gb200-nvke-ubuntu-training-kubeflow:
   README.md: 6e0d0783e62213d39341e9944056974f213fc3bae65eeb95f4a58ccca9f2c49d
   UPGRADING.md: 6ee15ba8b7e9af7a217a12de4afd166831e96ee8aaa3ae2115b48f5dd58e7b8c
   bundle-info.yaml: 09ffc894e716197eaf167425af64becbc21619a6f6260d37ee72e944b2061b3f
-  checksums.txt: ef05a0d3ae517b6784996fd4ec15689be87781687c2c87920be45870ced87833
+  checksums.txt: 6711e4033575454c2854e6122f3adc86b85f79dabd3934a2a9f70fa2868d664e
   deploy.sh: d53f0dd9aeba38cd386e164d6f4e11d741c5d0571b046de9f754e1b1dd55eee4
   recipe.yaml: 6b31ced1456bcb44ce9f7dcc77907cd6605409fbc6a1f64295bed622d57373b2
 gb200-oke-ubuntu-inference-dynamo:
@@ -2033,7 +2033,7 @@ gb200-oke-ubuntu-inference-dynamo:
   013-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   013-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   013-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  013-gpu-operator/values.yaml: 4e313fe7f84d10f4ba143d8fcac3e491704dfde63c67261f2fa604a2343b9b9d
+  013-gpu-operator/values.yaml: d8399704848f5c6a47c5fd1cf7e650cb786e828ed633833526b83455daf730e0
   014-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   014-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   014-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -2063,7 +2063,7 @@ gb200-oke-ubuntu-inference-dynamo:
   README.md: d9a2a0b4f61551badd8245379da0559743af7496c94be4df469f2389e1fe42fd
   UPGRADING.md: d0285f8996843d26acc8de3e83c277143b899c5e1dcc646d3053b94abcaced43
   bundle-info.yaml: ed32995bca9bba3c6da983bdb3a9110161cbe66ab401ca035906317003dfaf2f
-  checksums.txt: 89cfed083d074f1f0171b6138f6b3d53b849c08d5c77e12c9d12cfe472c67c83
+  checksums.txt: 140909b0ee0454fe9c488df62d38102834a8f6f1e62389179fa5918bd8223640
   deploy.sh: bf0aa65f24bba33f0b8cc5ed15bb3446863ad1dbac140956dbd85f9182cbe3e5
   recipe.yaml: b50b72ba84d2e824a64242b6ecd06857a5fca24738b3661bbf1c24af966ca80d
 gb200-oke-ubuntu-training-kubeflow:
@@ -2100,11 +2100,11 @@ gb200-oke-ubuntu-training-kubeflow:
   008-gpu-operator-pre/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   008-gpu-operator-pre/install.sh: 2d5622c9226209c3e6e88fa0156cd6adb2f6043f532ab85503b3fe1641337ead
   008-gpu-operator-pre/templates/kernel-module-params.yaml: 9388844f3e8010902aece92a17e2a9cbba2e04b26d38e1a98a5c476c23c6cab4
-  008-gpu-operator-pre/values.yaml: 030b458c92ca88dc51c680f9b6d466064cfda45c86aa5d75f57c2cba513f8710
+  008-gpu-operator-pre/values.yaml: 252c17f9315bbedc18a48737fd347eb8c1e366df7028dd4bd20480c84d218cdd
   009-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   009-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   009-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  009-gpu-operator/values.yaml: 030b458c92ca88dc51c680f9b6d466064cfda45c86aa5d75f57c2cba513f8710
+  009-gpu-operator/values.yaml: 252c17f9315bbedc18a48737fd347eb8c1e366df7028dd4bd20480c84d218cdd
   010-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   010-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   010-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -2148,7 +2148,7 @@ gb200-oke-ubuntu-training-kubeflow:
   README.md: 1d66aaa80e71ef7b4754df496ffa916fe1dd8e11db8df71e88ae7c9e49da2baf
   UPGRADING.md: 615101b96514caff51b99330944423605184464ded63f84286e7f9da7c555c6a
   bundle-info.yaml: d6f83adce52c56b61cb93d9854229190abe5e728d9b7e91aa90cbc7f5e2b640b
-  checksums.txt: fa83431d81eac896a0f3389cbf717be14befa1f6c42a979ef36aa9f1cfa016cd
+  checksums.txt: 9f176d1bd0911d0197e6030e5ba97993b305b04938be20bf5c3596145ef0ea5a
   deploy.sh: ede474aba1ebaff7e3954203dea3deb40201621b1127343d5a6a102ff415e75a
   recipe.yaml: c91f451bead4ad6cbfd98bc945c91c3e59718029978b043f7aa2e10cc854e2cb
 gb300-any:
@@ -2179,7 +2179,7 @@ gb300-any:
   007-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   007-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   007-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  007-gpu-operator/values.yaml: 6cf4f34fd9e0ffd2e540519a7500780ffcb2fe54b0294e5271e5f518aa6c78bf
+  007-gpu-operator/values.yaml: 25b1963e8a0d6f97a606459ac84471077cb9c0836b7677941dac26dd8fca2628
   008-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   008-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   008-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -2205,7 +2205,7 @@ gb300-any:
   README.md: 8a4987d4381be947dc2f2e506bb50bdcba9ad3785bddd1c92af1de4b0b4e67b8
   UPGRADING.md: 90971feceb1796391040e063f356b92c675a485ef8938fe0fe1b0baca3d89f86
   bundle-info.yaml: ce4f8e1ad5126454c3dc819fabb4add99c719f2f6e3015b833bedc2658c11055
-  checksums.txt: e1f09fa9465d8450d82e46a7a41060a09bd86b04b06fc9dc368b656a9dd50fec
+  checksums.txt: 92f385904d8467a4c630cbf937f83a0269c1b54729112313a672632be4498254
   deploy.sh: f3afe4eb13a954d712133035eb5beb320c4acef4a1c3219a09129b86b9312966
   recipe.yaml: bd4055206d1601f59cbaf95a0f2e3765f685007b08d7ca89b102a327b08325da
 gb300-eks-amazonlinux-inference:
@@ -2264,11 +2264,11 @@ gb300-eks-amazonlinux-inference:
   013-gpu-operator-pre/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   013-gpu-operator-pre/install.sh: 2d5622c9226209c3e6e88fa0156cd6adb2f6043f532ab85503b3fe1641337ead
   013-gpu-operator-pre/templates/kernel-module-params.yaml: 9388844f3e8010902aece92a17e2a9cbba2e04b26d38e1a98a5c476c23c6cab4
-  013-gpu-operator-pre/values.yaml: c333cbef0dd1b670b87d8ae48699e202658801291abd446f5dcbe21d4d135c95
+  013-gpu-operator-pre/values.yaml: 02acbe4771fa6e54d9a233cdacce7af7f3823442a8912c2401156bfa4d7f8e0e
   014-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   014-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   014-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  014-gpu-operator/values.yaml: c333cbef0dd1b670b87d8ae48699e202658801291abd446f5dcbe21d4d135c95
+  014-gpu-operator/values.yaml: 02acbe4771fa6e54d9a233cdacce7af7f3823442a8912c2401156bfa4d7f8e0e
   015-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   015-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   015-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -2294,7 +2294,7 @@ gb300-eks-amazonlinux-inference:
   README.md: 037bdf091531df82620541e563c60cdcff8aca3dc4c70bcfd784e06b944e5682
   UPGRADING.md: 24ac7e813a843fc1b5bc2798418a517a70d3f5a809f7a4593aff29414fb3846e
   bundle-info.yaml: 8a39ab9791cb277efc87f793d65110210b19d76183114561f1dc2c26f1123d85
-  checksums.txt: 5497c3df7df3677347a6cb21fcf56e5f2222a200bc50e0eefd9a8a240abf4196
+  checksums.txt: 36a0d4403ae2662af0f9b21f01e2703f834692f5f2d70039841678842f87cba7
   deploy.sh: 4187eaebc6605ef81e5963495d1e112cab1d0d79b75a866ac953d9832ab80713
   recipe.yaml: 55a7d64bdbe384bcda82ae2a19c69d82a8afa926c6ee3b9af244927bed4cb134
 gb300-eks-ubuntu-inference-dynamo:
@@ -2362,11 +2362,11 @@ gb300-eks-ubuntu-inference-dynamo:
   015-gpu-operator-pre/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   015-gpu-operator-pre/install.sh: 2d5622c9226209c3e6e88fa0156cd6adb2f6043f532ab85503b3fe1641337ead
   015-gpu-operator-pre/templates/kernel-module-params.yaml: 9388844f3e8010902aece92a17e2a9cbba2e04b26d38e1a98a5c476c23c6cab4
-  015-gpu-operator-pre/values.yaml: d24c8eb6946ff472ce9ddfb5a1a0e548c8df1a5a861e13f60c121bac11ea521b
+  015-gpu-operator-pre/values.yaml: 9cf72d88edcdcb8e264cdce121d427931cf1378d42a540cb60326cfb9004a8eb
   016-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   016-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   016-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  016-gpu-operator/values.yaml: d24c8eb6946ff472ce9ddfb5a1a0e548c8df1a5a861e13f60c121bac11ea521b
+  016-gpu-operator/values.yaml: 9cf72d88edcdcb8e264cdce121d427931cf1378d42a540cb60326cfb9004a8eb
   017-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   017-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   017-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -2396,7 +2396,7 @@ gb300-eks-ubuntu-inference-dynamo:
   README.md: 432b5a9cf02e9320e48ac8d4600c09a9abc65b2c7f65a0d22327e07c3abfb4a2
   UPGRADING.md: 2d2c15391f062be1fe0afea56a9018fae0a24ae66d85ca2f0383ceb5e1348fa6
   bundle-info.yaml: c99ed378523a9c784b4cc80bd87b81c15fe6fa37ffd9a7a43911a6918c9440f8
-  checksums.txt: 1044d5a29c9ec7c0012a9fe5087e28ef64bbd74e1d441f21ea54fb15432bb1cb
+  checksums.txt: da5e2d94d6b6ea6a3fe2533590390f6cd76e42512aa102745913d319f1690600
   deploy.sh: 212fc08a28e10cd728ee970b3b95f14a4e1921798819e88c08e2b71eee30d486
   recipe.yaml: 3e6408e3246f560caf8f5653035b9d7cc750f274a6c435762bfcb8a801fdc0cd
 gb300-eks-ubuntu-training-kubeflow:
@@ -2441,11 +2441,11 @@ gb300-eks-ubuntu-training-kubeflow:
   010-gpu-operator-pre/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   010-gpu-operator-pre/install.sh: 2d5622c9226209c3e6e88fa0156cd6adb2f6043f532ab85503b3fe1641337ead
   010-gpu-operator-pre/templates/kernel-module-params.yaml: 9388844f3e8010902aece92a17e2a9cbba2e04b26d38e1a98a5c476c23c6cab4
-  010-gpu-operator-pre/values.yaml: 56eddfde293e293f4ef7572f9106ad6d12a78a140b9a47ea79a4ca1a0467294c
+  010-gpu-operator-pre/values.yaml: 661ba699f1ded5861a672d4e00403bc776f9aac0618f1a389436a6c8a733e911
   011-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   011-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  011-gpu-operator/values.yaml: 56eddfde293e293f4ef7572f9106ad6d12a78a140b9a47ea79a4ca1a0467294c
+  011-gpu-operator/values.yaml: 661ba699f1ded5861a672d4e00403bc776f9aac0618f1a389436a6c8a733e911
   012-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   012-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   012-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -2485,7 +2485,7 @@ gb300-eks-ubuntu-training-kubeflow:
   README.md: f2fa4f8c040da5afbb54e231cda0d5057e04c3690c14e255c73ea6dc4e6712fe
   UPGRADING.md: bdd5d056b9689a8c6a89252a2a5f2f018967acc764c223a481e5087daafc9af1
   bundle-info.yaml: 2f270ac9384e11d5cfb41db114b7352067a074ee9c06d3e4602daf4a1c452bc4
-  checksums.txt: e723941c542aefddc299c77039536157a99ab4b8b17a1e7a15ddd1e5061fef76
+  checksums.txt: 88c5b630be0af53cc89b585d6a30c6c54bd42bd2775ce90b08023c337ff691d1
   deploy.sh: e708c427f523dc36fdd8464953e38228cf243897e9e7bdef3a2ed50d837bc902
   recipe.yaml: 2dda506513a8a441e1844d5133f876503638adf16be872eccfb300358ec0bcaf
 gb300-eks-ubuntu-training-slurm:
@@ -2530,11 +2530,11 @@ gb300-eks-ubuntu-training-slurm:
   010-gpu-operator-pre/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   010-gpu-operator-pre/install.sh: 2d5622c9226209c3e6e88fa0156cd6adb2f6043f532ab85503b3fe1641337ead
   010-gpu-operator-pre/templates/kernel-module-params.yaml: 9388844f3e8010902aece92a17e2a9cbba2e04b26d38e1a98a5c476c23c6cab4
-  010-gpu-operator-pre/values.yaml: 56eddfde293e293f4ef7572f9106ad6d12a78a140b9a47ea79a4ca1a0467294c
+  010-gpu-operator-pre/values.yaml: 661ba699f1ded5861a672d4e00403bc776f9aac0618f1a389436a6c8a733e911
   011-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   011-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  011-gpu-operator/values.yaml: 56eddfde293e293f4ef7572f9106ad6d12a78a140b9a47ea79a4ca1a0467294c
+  011-gpu-operator/values.yaml: 661ba699f1ded5861a672d4e00403bc776f9aac0618f1a389436a6c8a733e911
   012-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   012-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   012-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -2578,7 +2578,7 @@ gb300-eks-ubuntu-training-slurm:
   README.md: 5280e5305fa54a1b85669705aa65d0f97adfee42d6ab2e45c3b81dc437ee3111
   UPGRADING.md: 7560473c0c03ec088d1d0203f9f7c99b0829c25e8ca25d3b75c4311b5ed4329b
   bundle-info.yaml: 8ba7b6598e62cb0f74315756fa79ba571e31f4bd04e96bc34a2c6bc93a3ee7b0
-  checksums.txt: aafaf36596a0dc860b3a1bad0a710a82d31974cf76388fb83d1379732282ea33
+  checksums.txt: 78596da1ee227788b6c578d2e80586a268418ed7cfec0f0208167a35eb65da44
   deploy.sh: bef08882eafd47a1adefe5a6d101da276bcfb9f9e82b94112b6e39733fdbd1f4
   recipe.yaml: 8eea4c20d8307cd04bc485de51fe5ec0fb441a5479e9f2858d2da5f226a270c3
 gb300-generic-ubuntu-training:
@@ -2614,7 +2614,7 @@ gb300-generic-ubuntu-training:
   008-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   008-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   008-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  008-gpu-operator/values.yaml: ada801d9646a8f276dc67d277a86708543106ab105010f292fc8f4aec373580e
+  008-gpu-operator/values.yaml: 7a3f9662ce25cec852691f611bbbacb3b7e997ffb7b7b36461c8a7431edf0a29
   009-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   009-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   009-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -2649,7 +2649,7 @@ gb300-generic-ubuntu-training:
   README.md: 10d6a58babdb0ebd0308b704823019d3050ca69f9ad410fbbdd4603ef9a635f4
   UPGRADING.md: cf79ed6bca8dbe196eeb3e39f603365814f025481af63eb1810cb9ceab514aca
   bundle-info.yaml: b934920c3a9a8a891a5df648774576d747735c932f7000a43f0df68537dc6142
-  checksums.txt: 6b7f502c6cc228770788b4f5f933aac55675ca4eb05451c918f5bbd3e5e628cd
+  checksums.txt: 084aae594e1491f5717ad0898b331f6549ece9209d4da3778ebdce90197d840e
   deploy.sh: 21371477dae04e3a4c8bf7af21f03f87d582825bfeee5244c8d88b37f1cc3999
   recipe.yaml: 6c2ad3854bd767f3d4babe62f753f57bec3dce33c59278213b8b242e4608388f
 gb300-gke-cos-inference-dynamo:
@@ -2713,11 +2713,11 @@ gb300-gke-cos-inference-dynamo:
   014-gpu-operator-pre/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   014-gpu-operator-pre/install.sh: 2d5622c9226209c3e6e88fa0156cd6adb2f6043f532ab85503b3fe1641337ead
   014-gpu-operator-pre/templates/gke-critical-pods-quota.yaml: 56d3c6cc356e0cef396bd21a048af53ce1dc97988fecd47152f5244d2305be7a
-  014-gpu-operator-pre/values.yaml: b9b7c7bcf9b1400e02812ee3e399985eae7d62a963b8fdea2e74720db24b9f45
+  014-gpu-operator-pre/values.yaml: 6835453f323baf0da51e6ddad6c12858beb0c30362b80dc901ca03d55bc81140
   015-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   015-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   015-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  015-gpu-operator/values.yaml: b9b7c7bcf9b1400e02812ee3e399985eae7d62a963b8fdea2e74720db24b9f45
+  015-gpu-operator/values.yaml: 6835453f323baf0da51e6ddad6c12858beb0c30362b80dc901ca03d55bc81140
   016-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   016-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   016-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -2747,7 +2747,7 @@ gb300-gke-cos-inference-dynamo:
   README.md: 6bb4b45ad9abcbca739343c897ad41e21adf826658bbbeab2f78a30b409eb674
   UPGRADING.md: d0285f8996843d26acc8de3e83c277143b899c5e1dcc646d3053b94abcaced43
   bundle-info.yaml: 6d322ea5a6fbd077b69a6f2183c73ae27f942f571615a5a423c5bc2741d54be5
-  checksums.txt: 147b3c4f61da4e9f8e5b42f0658d675a5e570dbf7efb7b97963754c934a55302
+  checksums.txt: 0f7cd02d9e38317885952d8012589bcda6c6b89037510fecde6f65ad53591d58
   deploy.sh: 0eef0c0ae12d7500822fe1935fc774a99971a69194b43cea60c4a9dfc41e01c5
   recipe.yaml: e4326fc7104f38e8ebfd8be1a9218a6bd520cb8942d850bbca1d844ef2e8b16c
 gb300-gke-cos-training-kubeflow:
@@ -2788,11 +2788,11 @@ gb300-gke-cos-training-kubeflow:
   009-gpu-operator-pre/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   009-gpu-operator-pre/install.sh: 2d5622c9226209c3e6e88fa0156cd6adb2f6043f532ab85503b3fe1641337ead
   009-gpu-operator-pre/templates/gke-critical-pods-quota.yaml: 56d3c6cc356e0cef396bd21a048af53ce1dc97988fecd47152f5244d2305be7a
-  009-gpu-operator-pre/values.yaml: b9b7c7bcf9b1400e02812ee3e399985eae7d62a963b8fdea2e74720db24b9f45
+  009-gpu-operator-pre/values.yaml: 6835453f323baf0da51e6ddad6c12858beb0c30362b80dc901ca03d55bc81140
   010-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   010-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   010-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  010-gpu-operator/values.yaml: b9b7c7bcf9b1400e02812ee3e399985eae7d62a963b8fdea2e74720db24b9f45
+  010-gpu-operator/values.yaml: 6835453f323baf0da51e6ddad6c12858beb0c30362b80dc901ca03d55bc81140
   011-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   011-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -2827,7 +2827,7 @@ gb300-gke-cos-training-kubeflow:
   README.md: 8c8418b35e111e8ebb45f6f8b7d1d48c7819dbc4dc0fee0ff86772a7b29912a3
   UPGRADING.md: a0578607f6d8dd38c1cd5077778dc4dc21b4918bddf12538b3548e6509926fd6
   bundle-info.yaml: 7ed71ad8ccaad8ef904e47c3b62cb3b7bb73694749af7ffa3bbf37c8d878ccde
-  checksums.txt: 34fab270d5753a35fe24e45256b1fba7316c8f3014f78997a85550568694faa5
+  checksums.txt: 8a7630d5247058f93fbb6b6a20bb37dc2926a691f310dd461746ab0d6b3f3716
   deploy.sh: 70637d0eb2de1629336d45a229122cc25ed65bc4e111bfdcb51692efdf9d94d2
   recipe.yaml: cf7a46ba0ce588effa9803b57f3348f2c9f766e9c7a1e0820ded9069b4493b6c
 gb300-nvke-ubuntu-inference-dynamo:
@@ -2881,7 +2881,7 @@ gb300-nvke-ubuntu-inference-dynamo:
   012-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   012-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   012-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  012-gpu-operator/values.yaml: bb6d0b50ddc8e65dab64aeb6e24e44e94ffe84b26bb39ab2beaa41757e9048c5
+  012-gpu-operator/values.yaml: ae9755809fbeba1624abfd61e99d5adf7845d1c3e43586924aa126cd419cc30f
   013-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   013-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   013-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -2911,7 +2911,7 @@ gb300-nvke-ubuntu-inference-dynamo:
   README.md: 018bb448d9414224df263cfc623296124148919199e1a7b468a8b0929daf3a2b
   UPGRADING.md: d0285f8996843d26acc8de3e83c277143b899c5e1dcc646d3053b94abcaced43
   bundle-info.yaml: 561c15b1b01c052f01ee6b0561e2fe6880144436e525a512fd05388ed2372a16
-  checksums.txt: d41ab260c69176a354d4a7e03c1b15af92dcf982eed08d5fb67bfe58ef4afa60
+  checksums.txt: 755cdd9f818177a0107894d696bda372148d5254e776a9d325d586398bc65b07
   deploy.sh: b36c7b4fdd7d8801764610ca4853046995ce37f7d0cec1002c86d2d32bec733d
   recipe.yaml: 05ce08c77f281ce68a46b9f5378aa78ffa064901de64fb3a180e3b5f4ec1d43d
 gb300-nvke-ubuntu-training-kubeflow:
@@ -2942,7 +2942,7 @@ gb300-nvke-ubuntu-training-kubeflow:
   007-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   007-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   007-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  007-gpu-operator/values.yaml: bb6d0b50ddc8e65dab64aeb6e24e44e94ffe84b26bb39ab2beaa41757e9048c5
+  007-gpu-operator/values.yaml: ae9755809fbeba1624abfd61e99d5adf7845d1c3e43586924aa126cd419cc30f
   008-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   008-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   008-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -2977,7 +2977,7 @@ gb300-nvke-ubuntu-training-kubeflow:
   README.md: 3b076d9eda6553fef1b72bc1f17f3b098702142a89169fade93fd34f26310e39
   UPGRADING.md: a0578607f6d8dd38c1cd5077778dc4dc21b4918bddf12538b3548e6509926fd6
   bundle-info.yaml: 39958cb8244609403a90e7f282082fbe4802dd08105a052ca7ef9c58e6918dab
-  checksums.txt: 1e2c47e667583552c549d85a4d6403aeb70f477eb84f8805525847b339d331c0
+  checksums.txt: 21802328009879b51c279c553af7a1b472839c8ef748b39dc57cd3d07eb5963f
   deploy.sh: 02a87e2199106698d4d10cf0e6dacb5f7b027b7a0de0be2aaddfd5749b36c955
   recipe.yaml: 24a46f96cd7601da9e6a18817fe6514b876e9f408af16e39d4e8201ea8889e1e
 gb300-oke-ubuntu-training:
@@ -3029,7 +3029,7 @@ gb300-oke-ubuntu-training:
   011-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   011-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  011-gpu-operator/values.yaml: 89f0c7cefbab633c0d9de4ee076afef087be7e5258b9b35a23bb441e98c434f9
+  011-gpu-operator/values.yaml: a33ef62764e8050eef256c3704d7572301f41daa1dc566e57f4bbb6c67e322dd
   012-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   012-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   012-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -3050,7 +3050,7 @@ gb300-oke-ubuntu-training:
   README.md: a99e15b454d116ca1e54b80371ddcfe364a1831c71e72975568a7a98224633cc
   UPGRADING.md: 2aa2fe9d173cef0285a7c80daf538f01eaeb42a1d24a176bb832603b42852d80
   bundle-info.yaml: b654a0ea7aac4523b539731d8242365a3252e0daf2241c7c06abde214e03bfdc
-  checksums.txt: 679929b0203edb241c112879fc04950bb71ae5a8caa6453a43775b26c79c25bb
+  checksums.txt: 9d3a87e3b6565bb3925c69b1e2c29038582efaae3e5a601317e3f88b5bfdfda6
   deploy.sh: 97fb0e5746cd38c7ebacf8f244db40e0b099de80e2b476e80fce63866c3f36f7
   recipe.yaml: d846e1c1d1b081b705611d69103c4641c1ed947c72d514d92200720b4836677b
 h100-aks-ubuntu-inference-dynamo:
@@ -3121,7 +3121,7 @@ h100-aks-ubuntu-inference-dynamo:
   015-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   015-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   015-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  015-gpu-operator/values.yaml: c4dbd40910d706ec1beee4616f2c01638660fdfbb38e9114519309453cf3be62
+  015-gpu-operator/values.yaml: 0863919e61064d8338c6bdb0eead1ae40907d21b36adfd502008c563404cb841
   016-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   016-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   016-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -3151,7 +3151,7 @@ h100-aks-ubuntu-inference-dynamo:
   README.md: b7789b8b90a267e01e5521245175f716bde945f5459c8eed73be19afe087f578
   UPGRADING.md: 42d694641888f3e51b054f5a4719f67f520e42f2d8ec54586044130c14516a2c
   bundle-info.yaml: 423bf6bf3aecccd82023e5f80bfec9be21f71ad28888258a75125e0e5b62d51a
-  checksums.txt: fb2823700fcba7020c8aae169f053eb3f2962db0573354490a52d812ec6e3da7
+  checksums.txt: cbc129ce825dc61b13085278274c1e491d95839d9d14e429200bb7b4e795ec4c
   deploy.sh: cbaa83b5839e3ede6bc8c100b7a25e43aeea91d37d2dc21b72335bdf3ba0e312
   recipe.yaml: 23619496a324dba64cca43ca4289b63f0db5ad639d8102218d940e3d0987c0cc
 h100-aks-ubuntu-training-kubeflow:
@@ -3199,7 +3199,7 @@ h100-aks-ubuntu-training-kubeflow:
   010-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   010-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   010-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  010-gpu-operator/values.yaml: 8320474f55afaab762e8383dd0a918d7f62252e0451e552f687bb2eeafbbce01
+  010-gpu-operator/values.yaml: ad1efb4a1a5fe18da63f7ddea212f2e61a4ac861bac86a9fbd3c14c2e16b3ccd
   011-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   011-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -3234,7 +3234,7 @@ h100-aks-ubuntu-training-kubeflow:
   README.md: f9ea59dd13cd8d18b65ffceccb90744552c29aa7a81367643896ef6aba73e7c3
   UPGRADING.md: 586033a7e8aa4e61b761d4ae2e6e88b9cd5c0bb3634bbe9f3c70fee2954f21cf
   bundle-info.yaml: dfbeb303e9d23d8099ef9ed0f2908469692eb78dbeaa8897fe60f94d81ec4c2a
-  checksums.txt: cda78127200d130010483a4d2be07677b5616a32e1a39c55b1a905e952d6ae02
+  checksums.txt: b45b3b5f2ef1e2d46a8832bf93bd026fb015666efeebb690cae223690bcf9baa
   deploy.sh: 8d779afe107d794903106237adfb375711f0f38c3e26c2276f4bcd19d7157b42
   recipe.yaml: a47c6e3e5e7edb699a6c1fca5d22461846a8ae7f941276b9385c981ddc2ba6f0
 h100-aks-ubuntu-training-slurm:
@@ -3282,7 +3282,7 @@ h100-aks-ubuntu-training-slurm:
   010-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   010-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   010-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  010-gpu-operator/values.yaml: 8320474f55afaab762e8383dd0a918d7f62252e0451e552f687bb2eeafbbce01
+  010-gpu-operator/values.yaml: ad1efb4a1a5fe18da63f7ddea212f2e61a4ac861bac86a9fbd3c14c2e16b3ccd
   011-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   011-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -3325,7 +3325,7 @@ h100-aks-ubuntu-training-slurm:
   README.md: eefb56ce59dd1d3079a54a3f629f531adcee024e9817b1d8fff38aa15cda2124
   UPGRADING.md: 508d197dab45ee5328ed2c9d6b7778c175b6a466e073d7f8902b194516e7a5e8
   bundle-info.yaml: 0a063bfeb54b2a038d27779e33fc7651cfa165fc7bdb0b28cc3fe8e160e0e05d
-  checksums.txt: 0f2d483c14436d8473171d6b2b68f0da2aeeea52be60a89b848904154854719e
+  checksums.txt: 7f73264ba92bd13e2903eb06607ef85abe88b8a9f7bd2df6e5cea21cf1a741b3
   deploy.sh: 1cf208b96951418838837b8f582324165495e8e2c59900ea9fd2c7fa3aac549b
   recipe.yaml: 3b1efc893cf2b74bb7dbb36e2a81fdcbcaa658957e961fc7692981f6d039f57b
 h100-any:
@@ -3356,7 +3356,7 @@ h100-any:
   007-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   007-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   007-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  007-gpu-operator/values.yaml: 6cf4f34fd9e0ffd2e540519a7500780ffcb2fe54b0294e5271e5f518aa6c78bf
+  007-gpu-operator/values.yaml: 25b1963e8a0d6f97a606459ac84471077cb9c0836b7677941dac26dd8fca2628
   008-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   008-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   008-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -3382,7 +3382,7 @@ h100-any:
   README.md: eb74a4c1011dd3c2da71937112626570cd51842992f36910beefae6423ff4b57
   UPGRADING.md: 90971feceb1796391040e063f356b92c675a485ef8938fe0fe1b0baca3d89f86
   bundle-info.yaml: e53a47dc63917aed50eac7d7c1a0ef284bda77724135d4fe5a22190ee5cd4837
-  checksums.txt: 30f80b348c5857e0a2aa9160c07b0ee88b0e06cc2331beff0ccfb1fee02bfe61
+  checksums.txt: a929f5a30665ce87cdcaae1fb383ec990172a728250ebe7cee6d31da2855631a
   deploy.sh: f3afe4eb13a954d712133035eb5beb320c4acef4a1c3219a09129b86b9312966
   recipe.yaml: cde8fd50f9ab7203137e61e24332edccfd6abacb6214a71574fe401619437f69
 h100-bcm-ubuntu-training-kubeflow:
@@ -3418,7 +3418,7 @@ h100-bcm-ubuntu-training-kubeflow:
   008-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   008-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   008-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  008-gpu-operator/values.yaml: bf030affe53a116e7a0df1beb101c924c77d064f68333a82f1aa08d78daa2b60
+  008-gpu-operator/values.yaml: 88c4157ddc383861cc114579b00d144d01f293788450f6ee5e0361dedefefbc8
   009-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   009-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   009-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -3453,7 +3453,7 @@ h100-bcm-ubuntu-training-kubeflow:
   README.md: c995c593ae7479cf9c2e88e77b61e0c7d87e39374450ae1ffd35b54670d8e56d
   UPGRADING.md: a0578607f6d8dd38c1cd5077778dc4dc21b4918bddf12538b3548e6509926fd6
   bundle-info.yaml: 27ccd89a356707804932005cb0e5ef09e51d5bfe32f44b72558bbfb04fca9e64
-  checksums.txt: dfce7be43f4174a87df5361fb7b774846d2837a4ff70ac8734a17a42d3fc1f88
+  checksums.txt: adabf2b2b66219a8e8031e605855138f8aedb884173d6b51f5a2cbffca660829
   deploy.sh: 7d73b9e9416069884c65c6dc8cb6a0a8b18aad36fa78306d81840cde9da667a9
   recipe.yaml: d4186f597daa3327a579f3c23cc88e20b621281c8860e0bee755f4ccf0618576
 h100-cks-ubuntu-training:
@@ -3551,7 +3551,7 @@ h100-eks-amazonlinux-inference-dynamo:
   014-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   014-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   014-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  014-gpu-operator/values.yaml: e33866bb91952f581aae1d07328f060a4bc06f4bd0916a788d1f7734767e6804
+  014-gpu-operator/values.yaml: e222557d6ef62bf0945bccb85884304b1d2b1b4a24f96bc02a8c1ab6e9efa9f3
   015-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   015-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   015-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -3581,7 +3581,7 @@ h100-eks-amazonlinux-inference-dynamo:
   README.md: 6b83768de5ceb48f9bf161e64cf11abf8734ec886f1a971a36530a77f8059446
   UPGRADING.md: 2d2c15391f062be1fe0afea56a9018fae0a24ae66d85ca2f0383ceb5e1348fa6
   bundle-info.yaml: 52c0330f5408c9f2ad320cb6ff630aed94ea250fd9b345d2fbc7c6c90ee6903f
-  checksums.txt: a6a24a328e1e5ca139ff9a406664446ad730485a1b8c1ce002bed35d8b7c9a3d
+  checksums.txt: 656f81638f4c167dbecc53c1f2aca5f3bbb3396bc47ae471bc5f8faf0a8b7cc3
   deploy.sh: 2a699ebd12e819ae0fb40b46f292cdd9a138d66b2f60461cf75707cbde85b29a
   recipe.yaml: 0804badd26d28ba1edefce1a6864efd72b584e0b3d0a144f8ba20525662028c9
 h100-eks-ubuntu-inference-dynamo:
@@ -3648,7 +3648,7 @@ h100-eks-ubuntu-inference-dynamo:
   015-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   015-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   015-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  015-gpu-operator/values.yaml: 6cf4f34fd9e0ffd2e540519a7500780ffcb2fe54b0294e5271e5f518aa6c78bf
+  015-gpu-operator/values.yaml: 25b1963e8a0d6f97a606459ac84471077cb9c0836b7677941dac26dd8fca2628
   016-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   016-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   016-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -3678,7 +3678,7 @@ h100-eks-ubuntu-inference-dynamo:
   README.md: 07f8c1ea687d5ade638a7000021aa921e012dd04c4ae94291a4e1a2e02c10b18
   UPGRADING.md: 2d2c15391f062be1fe0afea56a9018fae0a24ae66d85ca2f0383ceb5e1348fa6
   bundle-info.yaml: 9a9fd3acc742d7e5a39146d3695a14641d7f7b1dca9d0f64e90caf160b91f274
-  checksums.txt: 2b8bf89a93f403d62afa669170e83cd13d66352e616078fa510544229c7ca40f
+  checksums.txt: 5ea7bc74ada6e73819db409a6a1c060874a60e9cc2290424e0d29c2eff162880
   deploy.sh: 212fc08a28e10cd728ee970b3b95f14a4e1921798819e88c08e2b71eee30d486
   recipe.yaml: 25d317d984594c6315f2168c35f46750851f4e54c6e49229a5a997d16d556f83
 h100-eks-ubuntu-inference-nim:
@@ -3741,7 +3741,7 @@ h100-eks-ubuntu-inference-nim:
   014-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   014-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   014-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  014-gpu-operator/values.yaml: 6cf4f34fd9e0ffd2e540519a7500780ffcb2fe54b0294e5271e5f518aa6c78bf
+  014-gpu-operator/values.yaml: 25b1963e8a0d6f97a606459ac84471077cb9c0836b7677941dac26dd8fca2628
   015-k8s-nim-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   015-k8s-nim-operator/install.sh: 2b9de828b2fb5bd9a1346bae26c10c30ab995b8457838609a25085f1b830482c
   015-k8s-nim-operator/upstream.env: a150597d228603c4ddc024dae47918e30dede96b1f89483930887e46d8f7b68a
@@ -3771,7 +3771,7 @@ h100-eks-ubuntu-inference-nim:
   README.md: 316cd5f21cc77a565ad7006584dcf6dd06f69c59693d25f0ab77fcc4288df6f0
   UPGRADING.md: 168800ea22ee465e91b6c2ea28af6c8d24069bc577d676fd91756ce8f531461a
   bundle-info.yaml: 4e8872982e2d5e89bd231769c7732a486867f8033460b441b1d70052a6fd7e28
-  checksums.txt: e456d916190b6435a97d4578fe07f1f8b82a968e52157a24ad35e8ee73ea5be7
+  checksums.txt: 8246a22a1ce230a594d6b5f06a6c100b02d73f341319331e15c6f4ca0a26386c
   deploy.sh: 3bbc580880673d4cce1d9f1b8e27a3ab4dde5b1fbf80eafced3c43f40b653bf0
   recipe.yaml: ecad5923db1d1064bede1915d88280eedb5d3ef040ffa106e05e5914a947d825
 h100-eks-ubuntu-inference-nim+lws:
@@ -3838,7 +3838,7 @@ h100-eks-ubuntu-inference-nim+lws:
   015-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   015-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   015-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  015-gpu-operator/values.yaml: 6cf4f34fd9e0ffd2e540519a7500780ffcb2fe54b0294e5271e5f518aa6c78bf
+  015-gpu-operator/values.yaml: 25b1963e8a0d6f97a606459ac84471077cb9c0836b7677941dac26dd8fca2628
   016-k8s-nim-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   016-k8s-nim-operator/install.sh: 2b9de828b2fb5bd9a1346bae26c10c30ab995b8457838609a25085f1b830482c
   016-k8s-nim-operator/upstream.env: a150597d228603c4ddc024dae47918e30dede96b1f89483930887e46d8f7b68a
@@ -3868,7 +3868,7 @@ h100-eks-ubuntu-inference-nim+lws:
   README.md: bc50b33e419540a0b9234bf595e229412ebeb3b369e6ca1789726604536c68d4
   UPGRADING.md: 168800ea22ee465e91b6c2ea28af6c8d24069bc577d676fd91756ce8f531461a
   bundle-info.yaml: 2e1ca086705e6ff9b6c98102e92b5150fc520888f44b1baa4d24c4c50e4772ee
-  checksums.txt: 716a390f8849683ff7f3680ec0fe2471f61f8ed4dd625f90129a7d00c95245be
+  checksums.txt: bd47c9f69bb52cf5497746c91b9ba79c43c7e6437a654866ca6df1e9728e26eb
   data/overlays/stock-render-opt-in.yaml: e9edcffa5bcbdb0d8b4d3417351f10384501f368791b9cc30934d0deaed6100b
   data/registry.yaml: f9dbb0c0e12b4f7932d93c44aded6be227bdb838c5be22e9ef0df93b3386ae1c
   deploy.sh: f7554a5ce673f5a00c0615c3cdf5637a5b1cc1b321e80d3584d06da6b0b9a22a
@@ -3914,7 +3914,7 @@ h100-eks-ubuntu-training-kubeflow:
   010-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   010-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   010-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  010-gpu-operator/values.yaml: f9bc767123bc057c5d8b89b1d3ecfb3ea2177bbb0400cc222ea4e54873563688
+  010-gpu-operator/values.yaml: ec8a4d858fba5e10bf520301d8a75d2ef5d503e0ccf14bbc1dea7f2e0d114789
   011-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   011-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -3949,7 +3949,7 @@ h100-eks-ubuntu-training-kubeflow:
   README.md: c49d5569f291b8464aac0a5ff0ad76fb067fca4307c0b80cb227ac7c530591c7
   UPGRADING.md: 81115ddbd179001eed4727a242c27e62550d92f5a09f17bd8ac7b0576b0a2559
   bundle-info.yaml: 0326985b47a48f0b2719733085f268d4949f523e884707dc661b3e905bc6e73b
-  checksums.txt: 6269ce40d56e94c66fb1968c7a9aa4bca681992a58d2cc8e9c307d12395bb1b3
+  checksums.txt: b63006ccc8eef21344c2e4512aedce7baacc5b9b03111b093d8b7bb577552d4e
   deploy.sh: 9f6fea7fc8568ab8837436b7ec9feebf259c0d92f8ae0d66a89d6d7d6c38aca9
   recipe.yaml: a8ac37349cc6a638f9234ccffdb0709cc8e3aff1e366fe60137b1e15c3cf6eda
 h100-eks-ubuntu-training-kubeflow+dra-eviction-node-label:
@@ -3993,7 +3993,7 @@ h100-eks-ubuntu-training-kubeflow+dra-eviction-node-label:
   010-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   010-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   010-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  010-gpu-operator/values.yaml: 3bff3c3dd08a371c9768a79b516c5aad9a80e6382e62a15a9e1b2eae7d6228fc
+  010-gpu-operator/values.yaml: 3c4282e6958a399efff7a477dfbfc1eab2e0f4e083d66745e7c9abce261ab549
   011-dra-node-labeler/Chart.yaml: 58bb63cbcd76f8077189545c72d0bbad4503ea392e67cd533d5f91435635dc50
   011-dra-node-labeler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-dra-node-labeler/install.sh: 4acbd445011c41fbcdda9381a33c61b1711b1ac9a14902d865a67a0b650233e2
@@ -4033,7 +4033,7 @@ h100-eks-ubuntu-training-kubeflow+dra-eviction-node-label:
   README.md: 80d63ba00405712d5b9e67014d5b75ef1831080b6d25889a20321ae4e32c98c8
   UPGRADING.md: 81115ddbd179001eed4727a242c27e62550d92f5a09f17bd8ac7b0576b0a2559
   bundle-info.yaml: 09ed949e1826ca65701f211d1cbd887a5f37a39c7735a0f66905ef5045f0faf2
-  checksums.txt: 4ca4e48849291e0167f473904c29060b119db37210383f362c215124b50e16ba
+  checksums.txt: aebf8d8452e7828891838dff4b4e0b8607e477560ff29c808bdd31741ddac824
   deploy.sh: 7f14d795578c79e1faf4bfcfd77e11c0acb74f0fac891d6101c614c49371dc89
   recipe.yaml: 971c491a6ba2ff89ac6adcad1875e98ebde0ab41bd6272afd19bdd05d666239e
 h100-eks-ubuntu-training-kubeflow+nktp:
@@ -4077,7 +4077,7 @@ h100-eks-ubuntu-training-kubeflow+nktp:
   010-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   010-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   010-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  010-gpu-operator/values.yaml: f9bc767123bc057c5d8b89b1d3ecfb3ea2177bbb0400cc222ea4e54873563688
+  010-gpu-operator/values.yaml: ec8a4d858fba5e10bf520301d8a75d2ef5d503e0ccf14bbc1dea7f2e0d114789
   011-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   011-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -4112,7 +4112,7 @@ h100-eks-ubuntu-training-kubeflow+nktp:
   README.md: c49d5569f291b8464aac0a5ff0ad76fb067fca4307c0b80cb227ac7c530591c7
   UPGRADING.md: 81115ddbd179001eed4727a242c27e62550d92f5a09f17bd8ac7b0576b0a2559
   bundle-info.yaml: 086faf184d4b17560a2a212bd71ed77def6675853f8023cad042bf8c5b2771e8
-  checksums.txt: 9cbb4a9729aa6e5051c7b3622c8e5d83dc4defa86ccad08536b1ab73a7435a9a
+  checksums.txt: 792a0cd6dedd8815b3f65a191f4ad8ffc5c76e06bd0166c422c7fe659c6e6801
   data/overlays/stock-render-opt-in.yaml: 28518490ca46ac3ecf1b7cb220cfc55c3c4d3e3f595446b6aab9894f15f80557
   data/registry.yaml: f9dbb0c0e12b4f7932d93c44aded6be227bdb838c5be22e9ef0df93b3386ae1c
   deploy.sh: 9f6fea7fc8568ab8837436b7ec9feebf259c0d92f8ae0d66a89d6d7d6c38aca9
@@ -4163,7 +4163,7 @@ h100-eks-ubuntu-training-kubeflow+user-overlay-components:
   011-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   011-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  011-gpu-operator/values.yaml: f9bc767123bc057c5d8b89b1d3ecfb3ea2177bbb0400cc222ea4e54873563688
+  011-gpu-operator/values.yaml: ec8a4d858fba5e10bf520301d8a75d2ef5d503e0ccf14bbc1dea7f2e0d114789
   012-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   012-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   012-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -4207,7 +4207,7 @@ h100-eks-ubuntu-training-kubeflow+user-overlay-components:
   README.md: 220325d5c67bb586c5714721349fa9c5b68a0ae2f771da6e3fc63c93ce64e230
   UPGRADING.md: 3835e9d3cd796ff244c12aacb0716b84b7912856c8542f0560de5d4730e3325d
   bundle-info.yaml: e21aa08dade910abeb15889b5146fcb36e003456cabdecc7dc32b81c1c959c0e
-  checksums.txt: 4872a482e9d3793c0d48dfb666a17660b6e48335a25b4108cfc650914acb1b7d
+  checksums.txt: c438b7cb88ad5bca3a904cb41a5ab59aa1dbecfc6ff1ce7e3ff65a5325cc2ba8
   data/overlays/stock-render-opt-in.yaml: 100a230e36a3fe11b9678bb4ad0dcd59fe8ae0a51534814dace25056bb9a2ba3
   data/registry.yaml: f9dbb0c0e12b4f7932d93c44aded6be227bdb838c5be22e9ef0df93b3386ae1c
   deploy.sh: f512b054d9378db2e1fb4149b0f2db0961e6658c963da7154c17ecc916d57ab7
@@ -4253,7 +4253,7 @@ h100-eks-ubuntu-training-kueue:
   010-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   010-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   010-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  010-gpu-operator/values.yaml: f9bc767123bc057c5d8b89b1d3ecfb3ea2177bbb0400cc222ea4e54873563688
+  010-gpu-operator/values.yaml: ec8a4d858fba5e10bf520301d8a75d2ef5d503e0ccf14bbc1dea7f2e0d114789
   011-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   011-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -4295,7 +4295,7 @@ h100-eks-ubuntu-training-kueue:
   README.md: a49b83c76908b304a2bb81f73e0a25584fa69a73bb860232ad231a589c2034d2
   UPGRADING.md: feffe29f01fa441be8b5a3983522286913c5331cc7a2ca606ca4c26949097bd5
   bundle-info.yaml: 7ec67a170660b2f1bad095984c3378ceec94d859760389f920a01653090d818f
-  checksums.txt: afb376c1d4e88e0008bf13c9d8999418d5bd1e6518fa753a9d8f40e05d076a89
+  checksums.txt: 233504c0d7645896ade85d3d0f9f55103d1c1fd44d76f7bf6c354a3c0f92ec13
   deploy.sh: e9df16c4b37f4c6e5202f795b3988ba540715d8204c274eaf9312994051f9cd5
   recipe.yaml: 1185607d69cfbff328559ff2af9933feb68b1fbc26af6a94b232da1c161ed6ad
 h100-eks-ubuntu-training-runai:
@@ -4355,7 +4355,7 @@ h100-eks-ubuntu-training-runai:
   012-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   012-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   012-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  012-gpu-operator/values.yaml: f9bc767123bc057c5d8b89b1d3ecfb3ea2177bbb0400cc222ea4e54873563688
+  012-gpu-operator/values.yaml: ec8a4d858fba5e10bf520301d8a75d2ef5d503e0ccf14bbc1dea7f2e0d114789
   013-nktp/apply-crds.sh: 0402e6f84d86d16247ad8882956ad657900872f629df633c69845d3c8b165e02
   013-nktp/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   013-nktp/install.sh: 2c38177e4d3c6307da8ee646a2cbfc4ab453a15e2066b251a1e712259d298b09
@@ -4381,7 +4381,7 @@ h100-eks-ubuntu-training-runai:
   README.md: 5883aae24c18f3d40772622bd39b2b641895b16eced5698bfa9b2dfc525f7876
   UPGRADING.md: 8dbb682313e8e6e7e69cfd0f048a1c36c344d3d5ee507768781d8612bb1e2fee
   bundle-info.yaml: 4934c7222e840316013c1885046753203708354efd13b7afeecbc84ef1f1d0ea
-  checksums.txt: c1461608b7acb56b680871f76de907608bd2728bbea1ed1e80a131d9d4fa6361
+  checksums.txt: e24aba4ff12debfab457aaa9eaf6f088fc2958ae8f5d721cacb53fd48060d597
   deploy.sh: dbe8c366226dfbb6d1cc34a1c97e737225493624a3116b7f8eea9555aa8a4822
   recipe.yaml: e16be34995a024dd89d6f0baa5b49656017afd3eec0fb554af8f656a2f62e6c1
 h100-eks-ubuntu-training-slurm:
@@ -4425,7 +4425,7 @@ h100-eks-ubuntu-training-slurm:
   010-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   010-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   010-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  010-gpu-operator/values.yaml: f9bc767123bc057c5d8b89b1d3ecfb3ea2177bbb0400cc222ea4e54873563688
+  010-gpu-operator/values.yaml: ec8a4d858fba5e10bf520301d8a75d2ef5d503e0ccf14bbc1dea7f2e0d114789
   011-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   011-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -4468,7 +4468,7 @@ h100-eks-ubuntu-training-slurm:
   README.md: e667e746c454c74b60d139de20b875cd20f286be412bdca132d0b5433b09b916
   UPGRADING.md: 7560473c0c03ec088d1d0203f9f7c99b0829c25e8ca25d3b75c4311b5ed4329b
   bundle-info.yaml: dab33ed9f33be14bd0c1340efea9d28dbef8087f19fa643015848a8f8539b4a9
-  checksums.txt: a304d1a3fe1c3239fa36c1da2be490fa982d9c1efa094f90c380e54067d83ba6
+  checksums.txt: 83f9aeb6bfce51ae3c488a56fad4cad1a14154cb75250f9600eb31e40c61e321
   deploy.sh: bef08882eafd47a1adefe5a6d101da276bcfb9f9e82b94112b6e39733fdbd1f4
   recipe.yaml: a4cfb4b96d72393dfc4024290b64142b60ec92abb1ff920e47d2a339cc30c4ea
 h100-eks-ubuntu-training-slurm+nvsentinel-slinky-drainer:
@@ -4512,7 +4512,7 @@ h100-eks-ubuntu-training-slurm+nvsentinel-slinky-drainer:
   010-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   010-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   010-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  010-gpu-operator/values.yaml: f9bc767123bc057c5d8b89b1d3ecfb3ea2177bbb0400cc222ea4e54873563688
+  010-gpu-operator/values.yaml: ec8a4d858fba5e10bf520301d8a75d2ef5d503e0ccf14bbc1dea7f2e0d114789
   011-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   011-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -4581,7 +4581,7 @@ h100-eks-ubuntu-training-slurm+nvsentinel-slinky-drainer:
   README.md: 6c1acf1c2fd5475ebb84fc70c7f3e1dde9984101868e6a67587c5eb56b54afd8
   UPGRADING.md: b6b72e1758b4b16fb26ed2a818b3a2836afe1cf6ec967c3d1f39aad9e9817e90
   bundle-info.yaml: 20c6fb0f3237ce2e7e06b118517942c4ec620a8ad4193c46f6335d52ecb6521f
-  checksums.txt: 5a520b6a793326b498b5b578b7ec5c8670297be26988001b44ede116465a6eef
+  checksums.txt: 75dcfe56ed2bce1aa77c170c9c4ae04b0e4d5f895b8d154db23b1d157b17871c
   data/overlays/stock-render-opt-in.yaml: 328e7217055d4c00c950d690a1579830a95456e9953214a1ec0803416edaaaf3
   data/registry.yaml: f9dbb0c0e12b4f7932d93c44aded6be227bdb838c5be22e9ef0df93b3386ae1c
   deploy.sh: 02352012f161b6f88f35548c7b68e842c9dc603839aa95e22bae37f8bc7aa0ff
@@ -4635,7 +4635,7 @@ h100-eks-ubuntu-training-slurm+slurm-accounting-aicr-provided:
   012-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   012-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   012-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  012-gpu-operator/values.yaml: f9bc767123bc057c5d8b89b1d3ecfb3ea2177bbb0400cc222ea4e54873563688
+  012-gpu-operator/values.yaml: ec8a4d858fba5e10bf520301d8a75d2ef5d503e0ccf14bbc1dea7f2e0d114789
   013-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   013-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   013-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -4682,7 +4682,7 @@ h100-eks-ubuntu-training-slurm+slurm-accounting-aicr-provided:
   README.md: d81057d4921fcb64885b355d7e9614e6a341c7b5f2aa6e9a6f4ed5f2c4ce0cde
   UPGRADING.md: 5817ed3c244889fb5f972ca73b4a8eac3f6ef9e5c9a0ccda0514d0d2b038ed81
   bundle-info.yaml: 18ccfa1f4eadedf58f64151523a896c999cb5bb51765b3cadf6eff5cc0262020
-  checksums.txt: 1ccf699e091b51d49496f4b5622a0fdc058dcfc73a0bdbbb332c5ba8e5c56c94
+  checksums.txt: 5ef3cb7861b466b1e284e67eed22fca7c53db1008bc6904b5c626e8471d10d9e
   deploy.sh: 024cf94e53bc8def4c616126dcc2df617c3c28b4fec7978adc4c26db89aa77f5
   recipe.yaml: 9062ad5295a8413cb55cb0c1c10afb5fe44ab2a41a12204f5c9dcd938965e56f
 h100-gke-cos-inference-dynamo:
@@ -4746,11 +4746,11 @@ h100-gke-cos-inference-dynamo:
   014-gpu-operator-pre/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   014-gpu-operator-pre/install.sh: 2d5622c9226209c3e6e88fa0156cd6adb2f6043f532ab85503b3fe1641337ead
   014-gpu-operator-pre/templates/gke-critical-pods-quota.yaml: 56d3c6cc356e0cef396bd21a048af53ce1dc97988fecd47152f5244d2305be7a
-  014-gpu-operator-pre/values.yaml: b9b7c7bcf9b1400e02812ee3e399985eae7d62a963b8fdea2e74720db24b9f45
+  014-gpu-operator-pre/values.yaml: 6835453f323baf0da51e6ddad6c12858beb0c30362b80dc901ca03d55bc81140
   015-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   015-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   015-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  015-gpu-operator/values.yaml: b9b7c7bcf9b1400e02812ee3e399985eae7d62a963b8fdea2e74720db24b9f45
+  015-gpu-operator/values.yaml: 6835453f323baf0da51e6ddad6c12858beb0c30362b80dc901ca03d55bc81140
   016-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   016-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   016-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -4785,7 +4785,7 @@ h100-gke-cos-inference-dynamo:
   README.md: f1f651f1b81b4dfc4c505f027f3903bb235262b3d9bb122161e05c0ef470fd6f
   UPGRADING.md: 1ffd0eeefe4bb9195052078c805fb892be3f956220c053c9cfc0ff05ad4b3cb3
   bundle-info.yaml: 861b1e8ba42519d3335baa93c180cd1be33f6bacd7b5eb8bac4b55659e98d0ea
-  checksums.txt: 63da3750be13c1ab33b49efc08b5aec0dd9d21527e110b4cdac94e55b3b14105
+  checksums.txt: aed4dc40092ec972ba2be02eb797be920c688ba2d72318e322b8111312628daa
   deploy.sh: f4a8b3350773de10adf80b9ea5f5238e4d48b1a8e1c5a2882c0ca46b6e764910
   recipe.yaml: 80403930f35601b5cd7c63997501c6a91249865a828b729431a4cfe6d645e362
 h100-gke-cos-inference-dynamo+knative:
@@ -4858,11 +4858,11 @@ h100-gke-cos-inference-dynamo+knative:
   016-gpu-operator-pre/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   016-gpu-operator-pre/install.sh: 2d5622c9226209c3e6e88fa0156cd6adb2f6043f532ab85503b3fe1641337ead
   016-gpu-operator-pre/templates/gke-critical-pods-quota.yaml: 56d3c6cc356e0cef396bd21a048af53ce1dc97988fecd47152f5244d2305be7a
-  016-gpu-operator-pre/values.yaml: b9b7c7bcf9b1400e02812ee3e399985eae7d62a963b8fdea2e74720db24b9f45
+  016-gpu-operator-pre/values.yaml: 6835453f323baf0da51e6ddad6c12858beb0c30362b80dc901ca03d55bc81140
   017-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   017-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   017-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  017-gpu-operator/values.yaml: b9b7c7bcf9b1400e02812ee3e399985eae7d62a963b8fdea2e74720db24b9f45
+  017-gpu-operator/values.yaml: 6835453f323baf0da51e6ddad6c12858beb0c30362b80dc901ca03d55bc81140
   018-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   018-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   018-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -4897,7 +4897,7 @@ h100-gke-cos-inference-dynamo+knative:
   README.md: 4c6bdceb6ebb582c1b3fc0d6af78c710e9ac328052353c3e6b8028c7354bdbb7
   UPGRADING.md: 1ffd0eeefe4bb9195052078c805fb892be3f956220c053c9cfc0ff05ad4b3cb3
   bundle-info.yaml: a27d667c8c4751acbbddec52053627464dbad8d15a628f02d9b61e8c836c77ca
-  checksums.txt: d78f7add50f704a5c53f0a8a22a56f6313b2bbe777799fc42ed71c4b04609ba5
+  checksums.txt: 9468a2d57665843c8647cf5d548320215c84afb9477cbe815652631dfa604cb7
   data/overlays/stock-render-opt-in.yaml: aca45cd707e9340ba67a197f6464662cc8a401d3cd566a58f254a1ea6a325453
   data/registry.yaml: f9dbb0c0e12b4f7932d93c44aded6be227bdb838c5be22e9ef0df93b3386ae1c
   deploy.sh: 88b61b485a60390b9943e39d3e3ec72b1881a46692a3f19ab717295888d11a78
@@ -4940,11 +4940,11 @@ h100-gke-cos-training-kubeflow:
   009-gpu-operator-pre/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   009-gpu-operator-pre/install.sh: 2d5622c9226209c3e6e88fa0156cd6adb2f6043f532ab85503b3fe1641337ead
   009-gpu-operator-pre/templates/gke-critical-pods-quota.yaml: 56d3c6cc356e0cef396bd21a048af53ce1dc97988fecd47152f5244d2305be7a
-  009-gpu-operator-pre/values.yaml: b9b7c7bcf9b1400e02812ee3e399985eae7d62a963b8fdea2e74720db24b9f45
+  009-gpu-operator-pre/values.yaml: 6835453f323baf0da51e6ddad6c12858beb0c30362b80dc901ca03d55bc81140
   010-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   010-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   010-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  010-gpu-operator/values.yaml: b9b7c7bcf9b1400e02812ee3e399985eae7d62a963b8fdea2e74720db24b9f45
+  010-gpu-operator/values.yaml: 6835453f323baf0da51e6ddad6c12858beb0c30362b80dc901ca03d55bc81140
   011-gke-nccl-tcpxo/Chart.yaml: e25a9f6fc8e192d7427cbf100d13efa1ae3670e1bdc5c67238b7a1dcf508bd98
   011-gke-nccl-tcpxo/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-gke-nccl-tcpxo/install.sh: d15b387b2ff18c783039f64a3c83ef7c83594a8c749cb6fcb470e90038538626
@@ -4986,7 +4986,7 @@ h100-gke-cos-training-kubeflow:
   README.md: de39ce73c669dae5c00f4bb760929608140ce7114e931f231587228e94191243
   UPGRADING.md: a0578607f6d8dd38c1cd5077778dc4dc21b4918bddf12538b3548e6509926fd6
   bundle-info.yaml: e62857edbcf3b53af3d6d8415429b31afe5899e68280e849543afa756d412a8a
-  checksums.txt: 9ba8fd0b94eec857a5e56130c132e289187a342a7586cef03f6798e4329570dd
+  checksums.txt: 69c6bfe3e775269d043f223116b5fab40d01a6c97f2c093cab83aa2c73135561
   deploy.sh: e815c212827f20362a7b5153da7aef08010d205721c97bc00171c6e7e2ee4090
   recipe.yaml: ff11b6a1fc1e57a525ff61fd57d5145799ade30927c87a4b1b773da1056bba54
 h100-gke-cos-training-kubeflow+gpustack-dra:
@@ -5028,11 +5028,11 @@ h100-gke-cos-training-kubeflow+gpustack-dra:
   009-gpu-operator-pre/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   009-gpu-operator-pre/install.sh: 2d5622c9226209c3e6e88fa0156cd6adb2f6043f532ab85503b3fe1641337ead
   009-gpu-operator-pre/templates/gke-critical-pods-quota.yaml: 56d3c6cc356e0cef396bd21a048af53ce1dc97988fecd47152f5244d2305be7a
-  009-gpu-operator-pre/values.yaml: b9b7c7bcf9b1400e02812ee3e399985eae7d62a963b8fdea2e74720db24b9f45
+  009-gpu-operator-pre/values.yaml: 6835453f323baf0da51e6ddad6c12858beb0c30362b80dc901ca03d55bc81140
   010-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   010-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   010-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  010-gpu-operator/values.yaml: b9b7c7bcf9b1400e02812ee3e399985eae7d62a963b8fdea2e74720db24b9f45
+  010-gpu-operator/values.yaml: 6835453f323baf0da51e6ddad6c12858beb0c30362b80dc901ca03d55bc81140
   011-gke-nccl-tcpxo/Chart.yaml: e25a9f6fc8e192d7427cbf100d13efa1ae3670e1bdc5c67238b7a1dcf508bd98
   011-gke-nccl-tcpxo/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-gke-nccl-tcpxo/install.sh: d15b387b2ff18c783039f64a3c83ef7c83594a8c749cb6fcb470e90038538626
@@ -5074,7 +5074,7 @@ h100-gke-cos-training-kubeflow+gpustack-dra:
   README.md: c26ff7c76e0f8dc0f42db2e9424a9f4b17f1f72af985d9c6ee97a725cfafdf36
   UPGRADING.md: a0578607f6d8dd38c1cd5077778dc4dc21b4918bddf12538b3548e6509926fd6
   bundle-info.yaml: eee4f9c79f2b291e11c97139520d44f5032010bee84bd8e93c37cd6171dd8ddc
-  checksums.txt: c867a989975def78322845e4c814a389788dca4e45cfd320b08eebecb6b105d0
+  checksums.txt: 364351ae41390d1c1b44208e5765d6777251c32588df8cfe32e8279334127fb4
   deploy.sh: e815c212827f20362a7b5153da7aef08010d205721c97bc00171c6e7e2ee4090
   recipe.yaml: 1a6bd1c9f1a74824cbad177f76196319b75635df773cdef72d92f07d91e202b8
 h100-gke-cos-training-kueue:
@@ -5115,11 +5115,11 @@ h100-gke-cos-training-kueue:
   009-gpu-operator-pre/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   009-gpu-operator-pre/install.sh: 2d5622c9226209c3e6e88fa0156cd6adb2f6043f532ab85503b3fe1641337ead
   009-gpu-operator-pre/templates/gke-critical-pods-quota.yaml: 56d3c6cc356e0cef396bd21a048af53ce1dc97988fecd47152f5244d2305be7a
-  009-gpu-operator-pre/values.yaml: b9b7c7bcf9b1400e02812ee3e399985eae7d62a963b8fdea2e74720db24b9f45
+  009-gpu-operator-pre/values.yaml: 6835453f323baf0da51e6ddad6c12858beb0c30362b80dc901ca03d55bc81140
   010-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   010-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   010-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  010-gpu-operator/values.yaml: b9b7c7bcf9b1400e02812ee3e399985eae7d62a963b8fdea2e74720db24b9f45
+  010-gpu-operator/values.yaml: 6835453f323baf0da51e6ddad6c12858beb0c30362b80dc901ca03d55bc81140
   011-gke-nccl-tcpxo/Chart.yaml: e25a9f6fc8e192d7427cbf100d13efa1ae3670e1bdc5c67238b7a1dcf508bd98
   011-gke-nccl-tcpxo/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-gke-nccl-tcpxo/install.sh: d15b387b2ff18c783039f64a3c83ef7c83594a8c749cb6fcb470e90038538626
@@ -5167,7 +5167,7 @@ h100-gke-cos-training-kueue:
   README.md: 31ef462f54ecd9d4a0891d8ffc7625c62dd1dca4d018e39e6ad264861e8de2b5
   UPGRADING.md: 8ac2a1c56bffa0ee1bb60bdfff93d0766c029f59a2863c6bf6e9282d5e3887b4
   bundle-info.yaml: 372f57f5e7db9de548e0f08927bb8739b16e5553330e34d21fd6feb0423d1535
-  checksums.txt: 05419af68d9b9cffc44d3e1e8e615031d8b9ba325d2607988ba86b4b4de5b98d
+  checksums.txt: c8ab8807ec54b9d16376c18677a51a90a87d84f14b6dbd6dabaabaa739672d45
   deploy.sh: cfcc5fa1fa64bfd3ca8f45c8c1a3a5627f270eedc9bf7f7b35c2677e1f09fe57
   recipe.yaml: c606b7a657a3f076801da22a3f6b588753df2b388650922041882e524689de07
 h100-gke-cos-training-runai:
@@ -5224,11 +5224,11 @@ h100-gke-cos-training-runai:
   011-gpu-operator-pre/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-gpu-operator-pre/install.sh: 2d5622c9226209c3e6e88fa0156cd6adb2f6043f532ab85503b3fe1641337ead
   011-gpu-operator-pre/templates/gke-critical-pods-quota.yaml: 56d3c6cc356e0cef396bd21a048af53ce1dc97988fecd47152f5244d2305be7a
-  011-gpu-operator-pre/values.yaml: b9b7c7bcf9b1400e02812ee3e399985eae7d62a963b8fdea2e74720db24b9f45
+  011-gpu-operator-pre/values.yaml: 6835453f323baf0da51e6ddad6c12858beb0c30362b80dc901ca03d55bc81140
   012-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   012-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   012-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  012-gpu-operator/values.yaml: b9b7c7bcf9b1400e02812ee3e399985eae7d62a963b8fdea2e74720db24b9f45
+  012-gpu-operator/values.yaml: 6835453f323baf0da51e6ddad6c12858beb0c30362b80dc901ca03d55bc81140
   013-gke-nccl-tcpxo/Chart.yaml: e25a9f6fc8e192d7427cbf100d13efa1ae3670e1bdc5c67238b7a1dcf508bd98
   013-gke-nccl-tcpxo/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   013-gke-nccl-tcpxo/install.sh: d15b387b2ff18c783039f64a3c83ef7c83594a8c749cb6fcb470e90038538626
@@ -5260,7 +5260,7 @@ h100-gke-cos-training-runai:
   README.md: 095f82cab2985bdcced66bcbf6992b55d2b9c8f3f4cd7c988bb7601403786e3b
   UPGRADING.md: a27e4c2dfdf63837d89230dcb347fbf3a3815ba8f0f899ffb70a76e9782910e6
   bundle-info.yaml: a1278faedd39805ca457d8e170b7219b14e3dc8bae9d4dad1c1031aea10cb5dc
-  checksums.txt: 07c91a9b9c03f00c4cf8a6d9ff1e7b67fe79f9486347cb154c523408ca4b0181
+  checksums.txt: 42d15195486119a62fc4607adbea1c737ee48580a2d1552d8150855290953bd1
   deploy.sh: 7e7e80aba6e34de20267c09f4719a198fe6a8b3cb93e554f0c472e0dee6d6501
   recipe.yaml: e60669ee074b906894f064c84d33d0940738fd66fde98a22944212c09c49a1d8
 h100-gke-cos-training-slurm:
@@ -5301,11 +5301,11 @@ h100-gke-cos-training-slurm:
   009-gpu-operator-pre/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   009-gpu-operator-pre/install.sh: 2d5622c9226209c3e6e88fa0156cd6adb2f6043f532ab85503b3fe1641337ead
   009-gpu-operator-pre/templates/gke-critical-pods-quota.yaml: 56d3c6cc356e0cef396bd21a048af53ce1dc97988fecd47152f5244d2305be7a
-  009-gpu-operator-pre/values.yaml: b9b7c7bcf9b1400e02812ee3e399985eae7d62a963b8fdea2e74720db24b9f45
+  009-gpu-operator-pre/values.yaml: 6835453f323baf0da51e6ddad6c12858beb0c30362b80dc901ca03d55bc81140
   010-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   010-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   010-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  010-gpu-operator/values.yaml: b9b7c7bcf9b1400e02812ee3e399985eae7d62a963b8fdea2e74720db24b9f45
+  010-gpu-operator/values.yaml: 6835453f323baf0da51e6ddad6c12858beb0c30362b80dc901ca03d55bc81140
   011-gke-nccl-tcpxo/Chart.yaml: e25a9f6fc8e192d7427cbf100d13efa1ae3670e1bdc5c67238b7a1dcf508bd98
   011-gke-nccl-tcpxo/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-gke-nccl-tcpxo/install.sh: d15b387b2ff18c783039f64a3c83ef7c83594a8c749cb6fcb470e90038538626
@@ -5358,7 +5358,7 @@ h100-gke-cos-training-slurm:
   README.md: e44d078825f7748f967a3e997866d1fc65ac5e92a4102cffa99306e6ab5240ef
   UPGRADING.md: 517ae1b08f8b1ca546b4b5f533521f53993a4579571ceaae2b312a4ca6498a50
   bundle-info.yaml: bbdc05c79ce92255ff52711fb387f9307bb55252f4e03d89b5b848a535891326
-  checksums.txt: e51acf6edb8ba3fd4835d2a119ea268cd3e07ce4944e1d5c10ca02d85e17b6f1
+  checksums.txt: 483ff86dcb44243842a1eef579309a488998b7ad4ea13ffd2c70636a11258935
   deploy.sh: 85b4a4005787e90b0b641665314da8aeadef25c14fdbef8ec958b1396a0ba1b0
   recipe.yaml: c885ae46dac4c96ed3263374774728a48b18ef785fc4ec552eb40c94766c0a8c
 h100-kind-inference-dynamo:
@@ -5706,7 +5706,7 @@ h200-any:
   007-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   007-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   007-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  007-gpu-operator/values.yaml: 6cf4f34fd9e0ffd2e540519a7500780ffcb2fe54b0294e5271e5f518aa6c78bf
+  007-gpu-operator/values.yaml: 25b1963e8a0d6f97a606459ac84471077cb9c0836b7677941dac26dd8fca2628
   008-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   008-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   008-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -5732,7 +5732,7 @@ h200-any:
   README.md: 90d084096a4fc99bb541a8d088b0bf30757a101db252c5fa5f01ffb4d2a90ed1
   UPGRADING.md: 90971feceb1796391040e063f356b92c675a485ef8938fe0fe1b0baca3d89f86
   bundle-info.yaml: 75322d5d7eb48069bbcf2282995aef652420450de7f685c95f71721feb179c19
-  checksums.txt: 527fc3937e3490a1f6775d3d2405cce33b01eb3b33b8cf3445660f57b50f96c0
+  checksums.txt: fb82cf9d12aae9e976be747d190b5ac11df64b38bcc24be2f483752429798aee
   deploy.sh: f3afe4eb13a954d712133035eb5beb320c4acef4a1c3219a09129b86b9312966
   recipe.yaml: cc6e7e241304d1fac8e80e25205491f7727884142c39a4caf167b08ed41af345
 h200-eks-inference:
@@ -5795,7 +5795,7 @@ h200-eks-inference:
   014-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   014-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   014-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  014-gpu-operator/values.yaml: 6cf4f34fd9e0ffd2e540519a7500780ffcb2fe54b0294e5271e5f518aa6c78bf
+  014-gpu-operator/values.yaml: 25b1963e8a0d6f97a606459ac84471077cb9c0836b7677941dac26dd8fca2628
   015-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   015-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   015-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -5821,7 +5821,7 @@ h200-eks-inference:
   README.md: c308b8dadff44e2e91de7fc94569e6c6a3f1509ca6baf96994ed28191ed5612a
   UPGRADING.md: 24ac7e813a843fc1b5bc2798418a517a70d3f5a809f7a4593aff29414fb3846e
   bundle-info.yaml: 337056adc8a45f1a4e19ab46b522dd0c4c4a9b5747d5775fc67f3ae3056f76c6
-  checksums.txt: a6816e82508eaba24f10a33586027881ce9ce68c24ca0364269c3645e6c57fdf
+  checksums.txt: c38752e3d3aff4b57ff605de43141e3b151588857c936a975a7d0064bdd19888
   deploy.sh: d12f07432e62ddf2c45520880114a7f8a8a6607bfe14a8908049906703597dc2
   recipe.yaml: 253cd609bd500aceb972bf237f178517c79785d041be95fcc1dd4f506c13ff06
 h200-eks-training-kubeflow:
@@ -5865,7 +5865,7 @@ h200-eks-training-kubeflow:
   010-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   010-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   010-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  010-gpu-operator/values.yaml: f9bc767123bc057c5d8b89b1d3ecfb3ea2177bbb0400cc222ea4e54873563688
+  010-gpu-operator/values.yaml: ec8a4d858fba5e10bf520301d8a75d2ef5d503e0ccf14bbc1dea7f2e0d114789
   011-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   011-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -5900,7 +5900,7 @@ h200-eks-training-kubeflow:
   README.md: 88e7447ab29fe39d9248a75874902b4bf675f82f6bad37e6408a612115757fac
   UPGRADING.md: 81115ddbd179001eed4727a242c27e62550d92f5a09f17bd8ac7b0576b0a2559
   bundle-info.yaml: 47291dcc78b81f2c88bda2c23548389de8a0ee8275abc38af04da2f862669af1
-  checksums.txt: 6180b18a6ca2c58c733e1e569b648dabed75306ae6a6189a9d01d989ffc96e8a
+  checksums.txt: a8ec80bd65a817c048105f7d403eb3d93ffe0ed9b0ce90addf2d4ca0030a691f
   deploy.sh: 9f6fea7fc8568ab8837436b7ec9feebf259c0d92f8ae0d66a89d6d7d6c38aca9
   recipe.yaml: c63d0dc3668aa49ff33c9981794551cb8ce22806fc69f9cd7a013ee38b4959c2
 h200-k0s-ubuntu-training:
@@ -5931,7 +5931,7 @@ h200-k0s-ubuntu-training:
   007-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   007-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   007-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  007-gpu-operator/values.yaml: 42f9be887180dca0316f4c1c231116db0fca72eb86bb1061d43a97e55319cc13
+  007-gpu-operator/values.yaml: 4a4d7063031b5a98c3ade6487399be0a50d1feea435f7c12109a7cb6aaa29ee8
   008-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   008-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   008-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -5957,7 +5957,7 @@ h200-k0s-ubuntu-training:
   README.md: e36f456a993bc1c5d2cdcf41f35cc065fb78c17484d8f14f7a77c7c2c4fa8903
   UPGRADING.md: 90971feceb1796391040e063f356b92c675a485ef8938fe0fe1b0baca3d89f86
   bundle-info.yaml: d7f429ef552b05405c4e41284022dcb1188ce750e44dc37b89833c09eee1e9df
-  checksums.txt: abdeae9754cf210108686eca8838c08a18ba1efcf06b4708d109205afe08c567
+  checksums.txt: 7b3715565fcdaae2a6e4ca84b1a816e3fe80475751cab120615e5b45eb344eef
   deploy.sh: 95c5cbf1f069b8bca7cd2e7b198cc0ce238663d9d8139c4e2da6413939bdc423
   recipe.yaml: d8a802a96d9129f0c2515be320a1fb663c018268469e9ab5025dcbc963def158
 l40-any:
@@ -5988,7 +5988,7 @@ l40-any:
   007-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   007-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   007-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  007-gpu-operator/values.yaml: 6cf4f34fd9e0ffd2e540519a7500780ffcb2fe54b0294e5271e5f518aa6c78bf
+  007-gpu-operator/values.yaml: 25b1963e8a0d6f97a606459ac84471077cb9c0836b7677941dac26dd8fca2628
   008-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   008-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   008-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -6014,7 +6014,7 @@ l40-any:
   README.md: 0f40e8e3eed0eff804cedb14ecb8cb72ac1cffe3607560de12cd0c5a355a9086
   UPGRADING.md: 90971feceb1796391040e063f356b92c675a485ef8938fe0fe1b0baca3d89f86
   bundle-info.yaml: bce043244da2e96b154dbe869f0eb49317f686ec2412034d318de3bfeb5950fc
-  checksums.txt: 60e7821b3fd2a1b6554fe0d7909fc782f9f81a89635e2d701f7e43d87fde292b
+  checksums.txt: 90a8425fdcd8ce492f1bd95d181bb40f73d857d395215549acff143c7cfa6c08
   deploy.sh: f3afe4eb13a954d712133035eb5beb320c4acef4a1c3219a09129b86b9312966
   recipe.yaml: 28c62365e90bff4294771e41d4927a60011ec85b94fc96c5a389c0a49880444a
 l40s-any:
@@ -6045,7 +6045,7 @@ l40s-any:
   007-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   007-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   007-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  007-gpu-operator/values.yaml: 6cf4f34fd9e0ffd2e540519a7500780ffcb2fe54b0294e5271e5f518aa6c78bf
+  007-gpu-operator/values.yaml: 25b1963e8a0d6f97a606459ac84471077cb9c0836b7677941dac26dd8fca2628
   008-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   008-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   008-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -6071,7 +6071,7 @@ l40s-any:
   README.md: 583344e4ee84fff29fecc48aef344d5829e52b71fb63932c28d3c4904e6794b6
   UPGRADING.md: 90971feceb1796391040e063f356b92c675a485ef8938fe0fe1b0baca3d89f86
   bundle-info.yaml: 58897402a7b2b45c21dd0e1249bbef12bc2015540fd9cb83ff9111dd0eebcb3c
-  checksums.txt: 133187bad7a8105de8c208e73c8c6dfaba53f2fa6a8b2dc1656c4638f08751b5
+  checksums.txt: 4570f93407d7f654e0246f52cf08710cf3e0b91ef2d4b640f6958a34087f574a
   deploy.sh: f3afe4eb13a954d712133035eb5beb320c4acef4a1c3219a09129b86b9312966
   recipe.yaml: 74d7953937d5521a3cd7ec719a50992a9e10d2d5b47799ddd79f01a3e7ee7c74
 l40s-oke-inference:
@@ -6126,7 +6126,7 @@ l40s-oke-inference:
   012-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   012-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   012-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  012-gpu-operator/values.yaml: 4e313fe7f84d10f4ba143d8fcac3e491704dfde63c67261f2fa604a2343b9b9d
+  012-gpu-operator/values.yaml: d8399704848f5c6a47c5fd1cf7e650cb786e828ed633833526b83455daf730e0
   013-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   013-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   013-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -6152,7 +6152,7 @@ l40s-oke-inference:
   README.md: 9b15299623db651a007b43653a35509cb8e87416c6ed8c5e574dc2c524618a6d
   UPGRADING.md: f1ef28deece8ed28a3ce7d42527cf4fd017808e1b75148baa444b200b3ebeb2c
   bundle-info.yaml: 5f25ce39df6474379c17489534a3b3c0c06340252f363047526ae8ce581153bb
-  checksums.txt: ed3e05a1a5141a8b9a151cdc21d2f9509eb7d993f69b90785db097c1847fb9e0
+  checksums.txt: 4f484700f6c519a89206b01776864447fa1a83fea89559f9b4694f1e118273f6
   deploy.sh: 9525ee45d5c3460027ded64e8b7f5c2d7915585ef12f277e64bf05c99bd3ec7a
   recipe.yaml: 4381c49f37c3dd9340486a379c0597c47223cc3f3af3eeb331c90dfc85b6afd6
 l40s-oke-training-kubeflow:
@@ -6188,7 +6188,7 @@ l40s-oke-training-kubeflow:
   008-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   008-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   008-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  008-gpu-operator/values.yaml: 4e313fe7f84d10f4ba143d8fcac3e491704dfde63c67261f2fa604a2343b9b9d
+  008-gpu-operator/values.yaml: d8399704848f5c6a47c5fd1cf7e650cb786e828ed633833526b83455daf730e0
   009-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   009-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   009-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -6232,7 +6232,7 @@ l40s-oke-training-kubeflow:
   README.md: f293a1938f3bd4d113d4966c22a8e1cacddeff071eeb47dd115b6e875fec63ac
   UPGRADING.md: 615101b96514caff51b99330944423605184464ded63f84286e7f9da7c555c6a
   bundle-info.yaml: a2b8feec0dc08ee2c5c1fd1cb0f4ed69d38d76828c53cd98a30040e53d8736cb
-  checksums.txt: 35b6d479d0c4b3e1832fd54b643db3fdd04d5cee930f054e17dd23283d2c4835
+  checksums.txt: 313116b5d80376eeb901e4f6cba28ba8543320f37897557463f134510f526d67
   deploy.sh: ede474aba1ebaff7e3954203dea3deb40201621b1127343d5a6a102ff415e75a
   recipe.yaml: d481900b8a08a6dff024f71bfadb995fbe82d2505401d3212146d78766af04c5
 monitoring-hpa:
@@ -6263,7 +6263,7 @@ monitoring-hpa:
   007-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   007-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   007-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  007-gpu-operator/values.yaml: 6cf4f34fd9e0ffd2e540519a7500780ffcb2fe54b0294e5271e5f518aa6c78bf
+  007-gpu-operator/values.yaml: 25b1963e8a0d6f97a606459ac84471077cb9c0836b7677941dac26dd8fca2628
   008-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   008-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   008-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -6289,7 +6289,7 @@ monitoring-hpa:
   README.md: eabf6badf0fd4c5f222413dc5f047984720fd1a5349ebc7001ce62a8a7b8ec03
   UPGRADING.md: 90971feceb1796391040e063f356b92c675a485ef8938fe0fe1b0baca3d89f86
   bundle-info.yaml: e260860d8ba2f5755ffcd13dbbf07c2576e2e8c7c72d3b9951b031b7df17ca95
-  checksums.txt: 83e69fd81fb713a0f48165f5e6b94697e185dd36686b564f897ac3a15216c07d
+  checksums.txt: 504187667c55d50eff1de7e894bdc64defbb1514c99047590693ad3812457713
   deploy.sh: f3afe4eb13a954d712133035eb5beb320c4acef4a1c3219a09129b86b9312966
   recipe.yaml: 4683ef0f2c172ef03bbf55848bdfb3767fcc3271c9ea50db4a44cde153161113
 ocp-inference-nim:
@@ -6485,7 +6485,7 @@ rke2-sles:
   008-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   008-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   008-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  008-gpu-operator/values.yaml: 0cc0050834dfecdcc2923dd6a51c9de52f0ba6533e51c6943bb0019a7c962ea8
+  008-gpu-operator/values.yaml: 0fa0e2fb9af6f85649f9e28f3a22a8fe5b766b460d2acd9aff701017d7a4711a
   009-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   009-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   009-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -6511,7 +6511,7 @@ rke2-sles:
   README.md: e4afc872811c2a75f7214fe4a5929c10ceed6fdf486169aa509a61ae93535d5a
   UPGRADING.md: 90971feceb1796391040e063f356b92c675a485ef8938fe0fe1b0baca3d89f86
   bundle-info.yaml: 9eac85609c4035e690205b68ee9d0c3bac79acecda7b2d5f8adc95c9ef8fa57d
-  checksums.txt: b28fc646c7f1d27395cbe389b0cbd62b4b60dd9e1714e13602b62650731aeef8
+  checksums.txt: 4de3bd7799c97f41456fca4afa6a9bf3270f0a77e273522add2606f2d1e2730a
   deploy.sh: c208f3fb64ed64b13337e3eeb8674a566c1bacf151c5ea6e7d79b368b5918c5f
   recipe.yaml: 693ec9e1c542168f3bc43e00cd4646e6e8d6fe433ac218d15ca35a621e26e772
 rtx-pro-6000-any:
@@ -6542,7 +6542,7 @@ rtx-pro-6000-any:
   007-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   007-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   007-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  007-gpu-operator/values.yaml: 6cf4f34fd9e0ffd2e540519a7500780ffcb2fe54b0294e5271e5f518aa6c78bf
+  007-gpu-operator/values.yaml: 25b1963e8a0d6f97a606459ac84471077cb9c0836b7677941dac26dd8fca2628
   008-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   008-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   008-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -6568,7 +6568,7 @@ rtx-pro-6000-any:
   README.md: c893fb82a31b72a74c8ffadf0062ca8355e2f6169b56999061879bed145e86a8
   UPGRADING.md: 90971feceb1796391040e063f356b92c675a485ef8938fe0fe1b0baca3d89f86
   bundle-info.yaml: 23d742cd51e0af7be0d78eba429b2e6a0101b959bb1ff57c2da91b0ef21ed7a6
-  checksums.txt: a3c0ff96d4ae27fedb4f0a91de208da455cc01497fc6adf694d2f8e4026843ea
+  checksums.txt: 75cd934bbf6d8fce55a08dd5d0dd799a71814efdfe46bdcc13021e409106153a
   deploy.sh: f3afe4eb13a954d712133035eb5beb320c4acef4a1c3219a09129b86b9312966
   recipe.yaml: 5758e880e4dd70e7d75eb4f5c86a267586d6c31cd047871a26ace7f585f2b428
 rtx-pro-6000-cks-ubuntu-training:
@@ -6662,7 +6662,7 @@ rtx-pro-6000-eks-amazonlinux-inference:
   013-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   013-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   013-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  013-gpu-operator/values.yaml: e33866bb91952f581aae1d07328f060a4bc06f4bd0916a788d1f7734767e6804
+  013-gpu-operator/values.yaml: e222557d6ef62bf0945bccb85884304b1d2b1b4a24f96bc02a8c1ab6e9efa9f3
   014-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   014-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   014-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -6688,7 +6688,7 @@ rtx-pro-6000-eks-amazonlinux-inference:
   README.md: 313f9a22f2bc948f77d1c1b011924e2e2dc9db859ef3e07025698e0ef414a55b
   UPGRADING.md: 24ac7e813a843fc1b5bc2798418a517a70d3f5a809f7a4593aff29414fb3846e
   bundle-info.yaml: 10cccb78f79b0533a4ad60f44c65ef0a9f1475007fe67af28982e35cdf90599a
-  checksums.txt: 4f75e0475e7f6eec9d13d4a2030f5024601fe303f44b9f734ba5d2e2513cb3bf
+  checksums.txt: aebb161fa697b35f3e1fb9fa4678b700f25bfe1a4a58b10fa0c74c6304724643
   deploy.sh: 4187eaebc6605ef81e5963495d1e112cab1d0d79b75a866ac953d9832ab80713
   recipe.yaml: 7046d2fe3ce460ac7a62740b99e4b83f36109def93d406c05ed1f2d057be935e
 rtx-pro-6000-eks-ubuntu-inference-dynamo:
@@ -6755,7 +6755,7 @@ rtx-pro-6000-eks-ubuntu-inference-dynamo:
   015-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   015-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   015-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  015-gpu-operator/values.yaml: 6cf4f34fd9e0ffd2e540519a7500780ffcb2fe54b0294e5271e5f518aa6c78bf
+  015-gpu-operator/values.yaml: 25b1963e8a0d6f97a606459ac84471077cb9c0836b7677941dac26dd8fca2628
   016-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   016-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   016-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -6785,7 +6785,7 @@ rtx-pro-6000-eks-ubuntu-inference-dynamo:
   README.md: 5931058eaa6d3bb18dd1eaf02dce2a1abeb0ceb72e3e05cf999da5ace28ba191
   UPGRADING.md: 2d2c15391f062be1fe0afea56a9018fae0a24ae66d85ca2f0383ceb5e1348fa6
   bundle-info.yaml: 8a783bddd3138d235caff15658f511de6504f9475e9aab7a6424d33c0a7c01e1
-  checksums.txt: 016e4b13b00a4e70d3a9a058fea12b7e337ced5aaa34f42cfe51a23440ab2806
+  checksums.txt: d32435ed197c8f9c47d385bbb4a206b32ca660d4821cf00f62bca9cc557274fe
   deploy.sh: 212fc08a28e10cd728ee970b3b95f14a4e1921798819e88c08e2b71eee30d486
   recipe.yaml: 1487c81d6f64102e951c999ad6cce7597ee0d9a6bf2c86f49cebe5c4511d8c67
 rtx-pro-6000-eks-ubuntu-inference-nim:
@@ -6848,7 +6848,7 @@ rtx-pro-6000-eks-ubuntu-inference-nim:
   014-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   014-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   014-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  014-gpu-operator/values.yaml: 6cf4f34fd9e0ffd2e540519a7500780ffcb2fe54b0294e5271e5f518aa6c78bf
+  014-gpu-operator/values.yaml: 25b1963e8a0d6f97a606459ac84471077cb9c0836b7677941dac26dd8fca2628
   015-k8s-nim-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   015-k8s-nim-operator/install.sh: 2b9de828b2fb5bd9a1346bae26c10c30ab995b8457838609a25085f1b830482c
   015-k8s-nim-operator/upstream.env: a150597d228603c4ddc024dae47918e30dede96b1f89483930887e46d8f7b68a
@@ -6878,7 +6878,7 @@ rtx-pro-6000-eks-ubuntu-inference-nim:
   README.md: 4ab6252a471bd2b61ae25a169cb280dae2a1e076fa6d55a2b9da9614338be690
   UPGRADING.md: 168800ea22ee465e91b6c2ea28af6c8d24069bc577d676fd91756ce8f531461a
   bundle-info.yaml: b734421e8b8d9ca183d335956407d7496e87d5960eb2ae1826e5b80288eb1803
-  checksums.txt: 6fc776205d93f51e87f9617fedda38de1b017ed31b7218c4d59a5ee60e87848c
+  checksums.txt: 7af994d9f2ca114396eb0055e469db1a8bce2da66f8525b86a6fcd5c1be2c829
   deploy.sh: 3bbc580880673d4cce1d9f1b8e27a3ab4dde5b1fbf80eafced3c43f40b653bf0
   recipe.yaml: 1bc36ad044d1f0509c848951ec857e4b23c49a86eca3c22997009ee649d7de54
 rtx-pro-6000-eks-ubuntu-training-kubeflow:
@@ -6922,7 +6922,7 @@ rtx-pro-6000-eks-ubuntu-training-kubeflow:
   010-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   010-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   010-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  010-gpu-operator/values.yaml: f9bc767123bc057c5d8b89b1d3ecfb3ea2177bbb0400cc222ea4e54873563688
+  010-gpu-operator/values.yaml: ec8a4d858fba5e10bf520301d8a75d2ef5d503e0ccf14bbc1dea7f2e0d114789
   011-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   011-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -6957,7 +6957,7 @@ rtx-pro-6000-eks-ubuntu-training-kubeflow:
   README.md: 469e8accadec8a6bb73f84e5659d5a7c3ca26a33ec60dd57a6f6e2e1b9dd7f3d
   UPGRADING.md: 81115ddbd179001eed4727a242c27e62550d92f5a09f17bd8ac7b0576b0a2559
   bundle-info.yaml: 8c9199d2d646b1df397d8e5bee39af8c3e2bf219cb5f8b875979376e6ce9d95c
-  checksums.txt: f6785a55c54151cdbed456fcf3863f817f1c2cc4fa37f0a74ad4978ecd50423c
+  checksums.txt: 9686c6c3a91edba4e281cb44d2dce9bad6cdcfb6ddfb0a148a6026c84d6173fb
   deploy.sh: 9f6fea7fc8568ab8837436b7ec9feebf259c0d92f8ae0d66a89d6d7d6c38aca9
   recipe.yaml: 6f6472e4872bce5413ffe02323414436bccdd6cb71d4878d772125737c9974ed
 rtx-pro-6000-lke-ubuntu-inference:
@@ -7007,7 +7007,7 @@ rtx-pro-6000-lke-ubuntu-inference:
   011-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   011-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   011-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  011-gpu-operator/values.yaml: 6cf4f34fd9e0ffd2e540519a7500780ffcb2fe54b0294e5271e5f518aa6c78bf
+  011-gpu-operator/values.yaml: 25b1963e8a0d6f97a606459ac84471077cb9c0836b7677941dac26dd8fca2628
   012-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   012-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   012-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -7033,7 +7033,7 @@ rtx-pro-6000-lke-ubuntu-inference:
   README.md: 64e65b7d5762430e57f0edc2227ed2ced070d06ff77bc6ddeacde6e741ea6d13
   UPGRADING.md: f1ef28deece8ed28a3ce7d42527cf4fd017808e1b75148baa444b200b3ebeb2c
   bundle-info.yaml: 734e5eca65d6b98a8b82f8661ef6bd680ad0ead0a27f5a8be9753d67382094e1
-  checksums.txt: 9d938e29e17830de6a6a41704672105954a40c737311edb4c6d92e30859ad1ea
+  checksums.txt: 85ea4003f8d104e35d2a19a27d4d1f071bebae9a674eb460d725d16566effcc0
   deploy.sh: 2679bee9a717c439f257fdff0ad0fa3ac018e6a67dc9f20180b0534b505ebb6c
   recipe.yaml: 2661bb516a1dd04847094644167f0811341c8535c73bfea53959e414123c3568
 rtx-pro-6000-lke-ubuntu-training-kubeflow:
@@ -7064,7 +7064,7 @@ rtx-pro-6000-lke-ubuntu-training-kubeflow:
   007-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   007-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   007-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  007-gpu-operator/values.yaml: 6cf4f34fd9e0ffd2e540519a7500780ffcb2fe54b0294e5271e5f518aa6c78bf
+  007-gpu-operator/values.yaml: 25b1963e8a0d6f97a606459ac84471077cb9c0836b7677941dac26dd8fca2628
   008-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   008-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   008-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -7099,7 +7099,7 @@ rtx-pro-6000-lke-ubuntu-training-kubeflow:
   README.md: 82e097d5e8d58369bcf3a1e0c53ac6b30ae101ce7b01e0ca89134445d7a7df9e
   UPGRADING.md: a0578607f6d8dd38c1cd5077778dc4dc21b4918bddf12538b3548e6509926fd6
   bundle-info.yaml: dbb46172bf1177c9a5587ef74f98101e7062f0b385c9c8ffc108ff14e850413a
-  checksums.txt: a261a1cc38650e51f30cbda215d055322dfc124a9cb2945bed62c96a0952693f
+  checksums.txt: a871392c49b9c47d6ee6cb43ad42ebc9afadf1cf00c7ece69fb788d71e7f26ae
   deploy.sh: 02a87e2199106698d4d10cf0e6dacb5f7b027b7a0de0be2aaddfd5749b36c955
   recipe.yaml: d0ff6d42edf793e209c05d5bc496d9243af790b38e10f9ef0e7ea3c215b66aae
 vr200-nvke-ubuntu-inference-dynamo:
@@ -7153,7 +7153,7 @@ vr200-nvke-ubuntu-inference-dynamo:
   012-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   012-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   012-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  012-gpu-operator/values.yaml: 784a31a312b95aef8130becdafb59403354470bee775d92f5b9b2c8fc4e8172e
+  012-gpu-operator/values.yaml: 9b0d0df6beb7cc98a3e9741aae39d518e7ead4d3f34271972ad1bcb4601c21c7
   013-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   013-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   013-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -7183,7 +7183,7 @@ vr200-nvke-ubuntu-inference-dynamo:
   README.md: cff771279d3e098ec2ea52721f6c3e1e9a8b8f0bb93749da4d4083b19c3f597d
   UPGRADING.md: d0285f8996843d26acc8de3e83c277143b899c5e1dcc646d3053b94abcaced43
   bundle-info.yaml: 85672aa467b6bb9b08dc653218b59178bdebc31e3cd4cf9941d4c3da862d21ce
-  checksums.txt: 9db7151f6a2c18121500d9e3c9ea8097ce03c6566ff4d80ea9699792140d16fd
+  checksums.txt: af12fed623626e2a0f1c10fbabe853bc47b291e46cdb878371208fb6f33dd64b
   deploy.sh: b36c7b4fdd7d8801764610ca4853046995ce37f7d0cec1002c86d2d32bec733d
   recipe.yaml: 865064bc5e11deafede42073c61e963b1464468a7fb498456c5af36a4e405d94
 vr200-nvke-ubuntu-training-kubeflow:
@@ -7214,7 +7214,7 @@ vr200-nvke-ubuntu-training-kubeflow:
   007-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   007-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   007-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  007-gpu-operator/values.yaml: 784a31a312b95aef8130becdafb59403354470bee775d92f5b9b2c8fc4e8172e
+  007-gpu-operator/values.yaml: 9b0d0df6beb7cc98a3e9741aae39d518e7ead4d3f34271972ad1bcb4601c21c7
   008-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   008-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   008-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -7263,7 +7263,7 @@ vr200-nvke-ubuntu-training-kubeflow:
   README.md: 13edc2e21cdbb0e93b1f58de2436e18276601c15485d009209b0ffc0ababccb1
   UPGRADING.md: 56c05028f691f61e762cc74f7cb3930d6112d72e185f58a301a8cc7f47ed9383
   bundle-info.yaml: bf2f68b26bfc7e9d7f4f60c788c59afa9a2b166fb3af6c4416a17bb0abb8cf07
-  checksums.txt: c224acb9623d4fb0e2e18d43251b80836cc0d59d3cff86b4a5892624b379dc2c
+  checksums.txt: 5626c87cd6823672f29cf6f2a367bbe42db3f1c77733cbb6fb808e5d5388b777
   deploy.sh: d55b51ae7dbf0f34bd6f5376d9c948715c726e8ff2b9517c6e9e077143300c55
   recipe.yaml: b8a1341ef6b8d5d47ab56055901589e127de5a42b34ca2a387f341369a546a3d
 vr200-rke2-ubuntu-inference-dynamo:
@@ -7328,7 +7328,7 @@ vr200-rke2-ubuntu-inference-dynamo:
   014-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   014-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   014-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  014-gpu-operator/values.yaml: d33e49fe022425dbff4e6f2c2e4163219c2054dc697d161121bdc9854c3e1c15
+  014-gpu-operator/values.yaml: 0440bd3204ff60b4a1b2c1ffe74d6c4d3544d41650b5c14995a58bf9e3f7bd3c
   015-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   015-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   015-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -7358,7 +7358,7 @@ vr200-rke2-ubuntu-inference-dynamo:
   README.md: 5a7aa5ffdec7e415e80a7b899c29138f387d4d4c70393cb45a5c8076071ecbfa
   UPGRADING.md: d0285f8996843d26acc8de3e83c277143b899c5e1dcc646d3053b94abcaced43
   bundle-info.yaml: 1f96117e3b31a88646c325f8b73afc06ea1e16d529808613fa375385183573ea
-  checksums.txt: ccc24ac7734ce5af6a445c528f48a800a3acbab971797ad5a464a30291c5d2e1
+  checksums.txt: 77b29ada20d909cab60ffa7a8ae155410c8e16020436723155593ba552e573c2
   deploy.sh: 0eef0c0ae12d7500822fe1935fc774a99971a69194b43cea60c4a9dfc41e01c5
   recipe.yaml: bb04ab3fd4938b916a5289ada4097e3abd211527fcb299c763061f3333cf230b
 vr200-rke2-ubuntu-training-kubeflow:
@@ -7399,7 +7399,7 @@ vr200-rke2-ubuntu-training-kubeflow:
   009-gpu-operator/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   009-gpu-operator/install.sh: e0221ae90329735340c5154ec3f38dc37558bfd3e061ca8d0363b8a3ac761b03
   009-gpu-operator/upstream.env: 8f416c0219ea7b7cb5cfa43c49405745eca2fb94d9f2175cf782b5b71334532d
-  009-gpu-operator/values.yaml: d33e49fe022425dbff4e6f2c2e4163219c2054dc697d161121bdc9854c3e1c15
+  009-gpu-operator/values.yaml: 0440bd3204ff60b4a1b2c1ffe74d6c4d3544d41650b5c14995a58bf9e3f7bd3c
   010-kai-scheduler/cluster-values.yaml: 49f560d440b0b58c4ec35c7f72fc187f23b94a69f5f7135482fa7070310bae26
   010-kai-scheduler/install.sh: 2a3dc2ac598bb9d501ac36283706847e9753cdac9fb239dfa516c1c3be1555a5
   010-kai-scheduler/upstream.env: 36f56a0bb461a34a99d6c21ed0cd22ff4ea331b203a53f2fe0a4955546184ed4
@@ -7434,6 +7434,6 @@ vr200-rke2-ubuntu-training-kubeflow:
   README.md: 0997009d003e8cac74971f08506d14965c83bfc7247ec021282f6c1a670f80a9
   UPGRADING.md: a0578607f6d8dd38c1cd5077778dc4dc21b4918bddf12538b3548e6509926fd6
   bundle-info.yaml: 5094abcf383c5dffeafb0d56aaf5d8823475e20d2e91ed93b3e25d4f765ff180
-  checksums.txt: 9214af8c37e85e6343b38d46185e0cd6a6a4e93b49056d85400e348f80e47315
+  checksums.txt: c6cd0f11200b9a41326e2346d18d37499484c190707903d0be252cdb45c2a163
   deploy.sh: 70637d0eb2de1629336d45a229122cc25ed65bc4e111bfdcb51692efdf9d94d2
   recipe.yaml: 58065192549825a413f8350501c561757a28800cfb995c867b0f3ee89c9f9351
